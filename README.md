@@ -317,31 +317,41 @@ Self-play works for Go *(AlphaGo)*. Self-play works for math *(AlphaProof)*. We'
 
 ## 🌐 Beyond Code — Where This Technique Applies
 
-The core loop is: **generate → verify automatically → learn from failures → repeat.** Coding is just where we proved it. This works in **any domain where you can check if the answer is right without a human.**
+The core loop is simple: **generate something → check if it's good → learn from what went wrong → try again.** We proved it on code. But it works anywhere you can measure whether the output is right or wrong.
 
-| Domain | The "Test" | Why it works |
-|:---|:---|:---|
-| 🗃️ **SQL generation** | Run the query, check if results match expected output | Perfect verification — database gives exact right/wrong signal |
-| 🔢 **Math & theorem proving** | Verify proofs mechanically (Lean, Coq, SymPy) | AlphaProof did this at scale; tinyforge does it on a laptop |
-| ⚡ **Hardware design (Verilog/VHDL)** | Simulate circuits against test benches | Chip companies already have test infrastructure — plug this in |
-| 🧪 **Drug molecule generation** | Verify properties via physics simulation (binding affinity, toxicity) | Iterate without a wet lab |
-| 🔍 **Regex & data parsing** | Test against example strings, verify matches | Fully automatable, instant feedback |
-| 🏗️ **Infrastructure-as-code** | Validate Terraform/K8s configs, dry-run deployments | Schema validation + plan diff = automatic verification |
-| 🤖 **Robotics control** | Run policy in simulation, measure objective | Sim-to-real is hard, but the self-improvement loop works in sim |
-| ⚖️ **Legal/compliance analysis** | Verify clauses against regulatory rules | Rules are mechanical — verification is automatic |
-| 🔐 **Security / fuzzing** | Did the generated input crash the software? | The "test" is whether it found a bug |
-| 📊 **Data transforms / ETL** | Input data → expected output data | Known input/output pairs = free verification |
-| 🛠️ **Compiler optimization** | Run tests for correctness, benchmark for speed | Two signals: correct + faster = better |
+### For engineers & researchers
 
-> **The pattern:** if your domain has a way to automatically score outputs — even partially — you can run this loop. The model doesn't need to be told the right answer. It just needs to be told what's wrong with its answer.
+| Domain | What's the "test"? |
+|:---|:---|
+| 🗃️ **SQL queries** | Run the query, check if the results match |
+| 🔢 **Math proofs** | Verify the proof mechanically (Lean, Coq, SymPy) |
+| ⚡ **Chip design (Verilog/VHDL)** | Simulate the circuit against test benches |
+| 🧪 **Drug molecules** | Check properties via physics simulation |
+| 🔐 **Security testing** | Did the generated input crash the software? |
+| 🤖 **Robotics** | Run the policy in simulation, measure the score |
+| 📊 **Data pipelines / ETL** | Input data in, expected data out — compare |
 
-### 🔑 What you need to apply this to your domain
+### For marketers, creators & everyone else
 
-1. **A task description** — what you want the model to produce
-2. **A verifier** — any function that takes the output and returns pass/fail with feedback
+| Domain | What's the "test"? |
+|:---|:---|
+| 📣 **Ad copy** | A/B test it — did people click? Click rate is automatic feedback |
+| 📧 **Email outreach** | Did they open? Did they reply? Open/reply rate = the verifier |
+| 🔎 **SEO content** | Did it rank? Did it get traffic? Google tells you |
+| 🛒 **Product descriptions** | Conversion rate — did people buy? |
+| 📱 **Social media posts** | Engagement. Likes, shares, saves — all measurable |
+| 🎓 **Teaching / tutoring** | Did the student get the next question right? |
+| ✍️ **Headlines & hooks** | Scroll-stop rate. You already track this |
+
+> **The idea:** if you can score the output — even roughly — the model can learn from its own mistakes. No labeled dataset needed. No expert in the loop. The model makes its own training data by failing and fixing.
+
+### 🔑 What you need
+
+1. **A task** — what you want the model to produce
+2. **A way to check** — any script/metric that says "good" or "bad" (and ideally, why)
 3. **A small model** — even 0.8B parameters is enough to start
 
-That's it. No labeled dataset. No teacher model. The model generates its own training data.
+That's it. The model teaches itself. On your laptop. Your data never leaves your machine.
 
 <br/>
 
