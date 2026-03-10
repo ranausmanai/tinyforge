@@ -2,8 +2,8 @@
 
 # 🔥 tinyforge
 
-**A tiny model that teaches itself to code better.**
-**On your laptop. No cloud. No teacher model. No human feedback.**
+**A tiny model that teaches itself to get better — at anything with a test.**
+**On your laptop. 6GB RAM. No cloud. No teacher model. No human feedback.**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-M1/M2/M3/M4-000000?style=for-the-badge&logo=apple&logoColor=white)](https://support.apple.com/en-us/HT211814)
@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 [![RAM](https://img.shields.io/badge/RAM-6GB-a855f7?style=for-the-badge)]()
 
-*We discovered that a **0.8B parameter model** can meaningfully improve at coding by learning from its own test failures — using only **6GB of RAM** on a MacBook Air.*
+*We discovered that a **0.8B parameter model** can meaningfully improve itself by learning from its own failures — using only **6GB of RAM** on a MacBook Air. We proved it on code. The technique works anywhere you can automatically verify the output.*
 
 </div>
 
@@ -312,6 +312,36 @@ python -m mlx_lm.lora \
 The **technique** is the contribution, not the model size.
 
 Self-play works for Go *(AlphaGo)*. Self-play works for math *(AlphaProof)*. We're showing it works for **code**, on hardware anyone can afford.
+
+<br/>
+
+## 🌐 Beyond Code — Where This Technique Applies
+
+The core loop is: **generate → verify automatically → learn from failures → repeat.** Coding is just where we proved it. This works in **any domain where you can check if the answer is right without a human.**
+
+| Domain | The "Test" | Why it works |
+|:---|:---|:---|
+| 🗃️ **SQL generation** | Run the query, check if results match expected output | Perfect verification — database gives exact right/wrong signal |
+| 🔢 **Math & theorem proving** | Verify proofs mechanically (Lean, Coq, SymPy) | AlphaProof did this at scale; tinyforge does it on a laptop |
+| ⚡ **Hardware design (Verilog/VHDL)** | Simulate circuits against test benches | Chip companies already have test infrastructure — plug this in |
+| 🧪 **Drug molecule generation** | Verify properties via physics simulation (binding affinity, toxicity) | Iterate without a wet lab |
+| 🔍 **Regex & data parsing** | Test against example strings, verify matches | Fully automatable, instant feedback |
+| 🏗️ **Infrastructure-as-code** | Validate Terraform/K8s configs, dry-run deployments | Schema validation + plan diff = automatic verification |
+| 🤖 **Robotics control** | Run policy in simulation, measure objective | Sim-to-real is hard, but the self-improvement loop works in sim |
+| ⚖️ **Legal/compliance analysis** | Verify clauses against regulatory rules | Rules are mechanical — verification is automatic |
+| 🔐 **Security / fuzzing** | Did the generated input crash the software? | The "test" is whether it found a bug |
+| 📊 **Data transforms / ETL** | Input data → expected output data | Known input/output pairs = free verification |
+| 🛠️ **Compiler optimization** | Run tests for correctness, benchmark for speed | Two signals: correct + faster = better |
+
+> **The pattern:** if your domain has a way to automatically score outputs — even partially — you can run this loop. The model doesn't need to be told the right answer. It just needs to be told what's wrong with its answer.
+
+### 🔑 What you need to apply this to your domain
+
+1. **A task description** — what you want the model to produce
+2. **A verifier** — any function that takes the output and returns pass/fail with feedback
+3. **A small model** — even 0.8B parameters is enough to start
+
+That's it. No labeled dataset. No teacher model. The model generates its own training data.
 
 <br/>
 
