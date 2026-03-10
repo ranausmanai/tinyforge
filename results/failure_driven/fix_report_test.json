@@ -1,0 +1,23 @@
+{
+  "teacher_model": "qwen2.5-coder:14b",
+  "base_url": "http://localhost:11434/v1",
+  "total_failures": 2,
+  "fixed": 2,
+  "fix_rate": 1.0,
+  "results": [
+    {
+      "task_id": "first_unique_char",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    },
+    {
+      "task_id": "binary_search_first",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  ]
+}

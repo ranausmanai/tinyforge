@@ -1,0 +1,99 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "seed": 1337,
+  "task_passed": 4,
+  "task_total": 8,
+  "task_pass_rate": 0.5,
+  "test_passed": 17,
+  "test_total": 24,
+  "test_pass_rate": 0.7083333333333334,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def sum_even_numbers(nums):\\n    return sum(x for x in nums if x % 2 == 0)"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=0, got=-1; test#2: expected=1, got=-1",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def first_unique_char(s):\\n    return -1 if len(set(s)) < len(s) else -1 if len(set(s)) == 1 else -1"
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "completion_preview": "def is_anagram(a, b):\\n    return set(a.lower().replace(' ', '').lower()) == set(b.lower().replace(' ', '').lower())"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: timeout; test#1: timeout",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def binary_search_first(nums, target):\\n    left, right = 0, len(nums) - 1\\n    while left < right:\\n        mid = left + (right - left) // 2\\n        if nums[mid] < target:\\n            left = mid\\n        else:\\n            r"
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: expected=[[1, 6], [8, 10], [15, 18]], got=[[1, 18]]",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "completion_preview": "```python\\ndef merge_intervals(intervals):\\n    if not intervals:\\n        return []\\n\\n    merged = [intervals[0]]\\n    for i in range(1, len(intervals)):\\n        current = merged[-1]\\n        left = intervals[i][0]\\n        ri"
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "completion_preview": "```python\\ndef two_sum_indices(nums, target):\\n    seen = set()\\n    for i in range(len(nums)):\\n        for j in range(i + 1, len(nums)):\\n            if nums[i] + nums[j] == target:\\n                return [i, j]\\n    return "
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=['1', '2', 'Fizz', '4', 'Buzz'], got=['1', '2', '4']; test#2: expected=['1', '2', 'Fizz', '4', 'Buzz', 'Fizz', '7', '8', 'Fizz', 'Buzz', '11', 'Fizz', '13', '14', 'FizzBuzz'], got=['1', '2', '4', '7', '8', '11', '13', '14']",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def fizzbuzz_list(n):\\n    return [str(x) for x in range(1, n + 1) if x % 3 != 0 and x % 5 != 0]"
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "completion_preview": "def valid_parentheses(s):\\n    stack = []\\n    for ch in s:\\n        if ch in '()[]':\\n            stack.append(ch)\\n        else:\\n            if not stack:\\n                return True\\n            ch = stack.pop()\\n           "
+    }
+  ]
+}

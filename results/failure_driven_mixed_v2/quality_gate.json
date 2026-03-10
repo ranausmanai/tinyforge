@@ -1,0 +1,12 @@
+{
+  "base_eval": "results/failure_driven_mixed_v2/base_eval_after.json",
+  "tuned_eval": "results/failure_driven_mixed_v2/tuned_eval.json",
+  "adapter_path": "outputs/failure_driven_mixed/adapter",
+  "base_task_pass_rate": 0.25,
+  "tuned_task_pass_rate": 0.25,
+  "task_delta": 0.0,
+  "base_test_pass_rate": 0.5,
+  "tuned_test_pass_rate": 0.5416666666666666,
+  "test_delta": 0.04166666666666663,
+  "decision": "keep"
+}

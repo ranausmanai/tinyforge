@@ -1,0 +1,61 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/failure_driven/adapter",
+  "tasks_file": "data/failure_driven/failures.jsonl",
+  "task_pass_rate": 0.0,
+  "test_pass_rate": 0.3333333333333333,
+  "task_passed": 0,
+  "task_total": 6,
+  "test_passed": 6,
+  "test_total": 18,
+  "results": [
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: NameError(\"name 'c' is not defined\"); test#1: NameError(\"name 'c' is not defined\"); test#2: NameError(\"name 'c' is not defined\")",
+      "completion_preview": "def first_unique_char(s):\\n    return -1 if any(c not in s for c in s) else s.index(c)"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: expected=1, got=2",
+      "completion_preview": "def binary_search_first(nums, target):\\n    left = 0\\n    right = len(nums) - 1\\n    while left <= right:\\n        mid = left + (right - left) // 2\\n        if nums[mid] == target:\\n            return mid\\n        elif nums[mid] < target:\\n        "
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: IndexError('list assignment index out of range'); test#1: IndexError('list assignment index out of range')",
+      "completion_preview": "def merge_intervals(intervals):\\n    merged = []\\n    if not intervals:\\n        return merged\\n    \\n    last_end = intervals[0][1]\\n    for start, end in intervals:\\n        if end < last_end:\\n            merged.append((start, end))\\n        else"
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=[0, 1], got=[[0, 1]]; test#1: expected=[1, 2], got=[[1, 2]]",
+      "completion_preview": "def two_sum_indices(nums, target):\\n    indices = []\\n    for i in range(len(nums)):\\n        for j in range(i + 1, len(nums)):\\n            if nums[i] + nums[j] == target:\\n                indices.append([i, j])\\n                break\\n    return"
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: expected=['1', '2', 'Fizz', '4', 'Buzz'], got=['Fizz', 'Buzz']; test#1: expected=['1'], got=[]; test#2: expected=['1', '2', 'Fizz', '4', 'Buzz', 'Fizz', '7', '8', 'Fizz', 'Buzz', '11', 'Fizz', '13', '14', 'FizzBuzz'], got=['Fizz', 'Buzz', 'Fizz', 'Fizz', 'Buzz', 'Fizz', 'Fizz']",
+      "completion_preview": "def fizzbuzz_list(n):\\n    result = []\\n    for i in range(1, n + 1):\\n        if i % 3 == 0:\\n            result.append(\"Fizz\")\\n        elif i % 5 == 0:\\n            result.append(\"Buzz\")\\n        elif i % 10 == 0:\\n            result.append(\"Fiz"
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#1: expected=False, got=True",
+      "completion_preview": "def valid_parentheses(s):\\n    stack = []\\n    for char in s:\\n        if char == '(':\\n            stack.append(char)\\n        elif char == ')':\\n            if not stack:\\n                return False\\n            stack.pop()\\n    return len(stack"
+    }
+  ]
+}

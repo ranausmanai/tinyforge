@@ -1,0 +1,20 @@
+train: true
+fine_tune_type: lora
+optimizer: adafactor
+
+num_layers: 2
+batch_size: 1
+iters: 50
+val_batches: 1
+learning_rate: 5e-6
+steps_per_report: 10
+steps_per_eval: 25
+grad_accumulation_steps: 2
+max_seq_length: 192
+grad_checkpoint: true
+save_every: 25
+
+lora_parameters:
+  rank: 8
+  dropout: 0.0
+  scale: 12.0

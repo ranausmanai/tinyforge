@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1338,
+  "start_task": 64,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/64",
+    "HumanEval/65",
+    "HumanEval/66",
+    "HumanEval/67",
+    "HumanEval/68",
+    "HumanEval/69",
+    "HumanEval/70",
+    "HumanEval/71"
+  ],
+  "public_passed": 54,
+  "public_total": 78,
+  "results": [
+    {
+      "task_id": "HumanEval/64",
+      "public_passed": 4,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def vowels_count(s):\\n    \"\"\"Write a function vowels_count which takes a string representing\\n    a word as input and returns the number of vowels in the string.\\n    Vowels in this case are 'a', 'e', 'i', 'o', 'u'. Here, '"
+    },
+    {
+      "task_id": "HumanEval/65",
+      "public_passed": 3,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def circular_shift(x, shift):\\n    digits = [str(d) for d in str(x)]\\n    result = []\\n    for i in range(len(digits)):\\n        result.append(digits[(i + shift) % len(digits)])\\n    return ''.join(result)"
+    },
+    {
+      "task_id": "HumanEval/66",
+      "public_passed": 8,
+      "public_total": 8,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def digitSum(s):\\n    return sum(ord(c) for c in s if c.isupper())"
+    },
+    {
+      "task_id": "HumanEval/67",
+      "public_passed": 0,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def fruit_distribution(s,n):\\n    return n"
+    },
+    {
+      "task_id": "HumanEval/68",
+      "public_passed": 8,
+      "public_total": 8,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def pluck(arr):\\n    if not arr:\\n        return []\\n    smallest = float('inf')\\n    index = 0\\n    for i, v in enumerate(arr):\\n        if v % 2 == 0:\\n            if v < smallest:\\n                smallest = v\\n               "
+    },
+    {
+      "task_id": "HumanEval/69",
+      "public_passed": 23,
+      "public_total": 25,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def search(lst):\\n    \"\"\"\\n    You are given a non-empty list of positive integers. Return the greatest integer that is greater than \\n    zero, and has a frequency greater than or equal to the value of the integer itself. "
+    },
+    {
+      "task_id": "HumanEval/70",
+      "public_passed": 3,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def strange_sort_list(lst):\\n    if not lst:\\n        return lst\\n    return sorted(lst, key=lambda x: lst.count(x))"
+    },
+    {
+      "task_id": "HumanEval/71",
+      "public_passed": 5,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def triangle_area(a, b, c):\\n    if a + b <= c or a + c <= b or b + c <= a:\\n        return -1\\n    return round(a * b / 2, 2)"
+    }
+  ],
+  "samples_file": "results/autonomous_loop/slice_64_71_feedback.jsonl"
+}

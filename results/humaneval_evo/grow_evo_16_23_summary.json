@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 16,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/16",
+    "HumanEval/17",
+    "HumanEval/18",
+    "HumanEval/19",
+    "HumanEval/20",
+    "HumanEval/21",
+    "HumanEval/22",
+    "HumanEval/23"
+  ],
+  "public_passed": 17,
+  "public_total": 35,
+  "results": [
+    {
+      "task_id": "HumanEval/16",
+      "public_passed": 2,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef count_distinct_characters(string: str) -> int:\\n    return len(set(string))\\n```"
+    },
+    {
+      "task_id": "HumanEval/17",
+      "public_passed": 1,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List\\n\\ndef parse_music(music_string: str) -> List[int]:\\n    notes = []\\n    for note in music_string:\\n        notes.append(int(note))\\n    return notes\\n```"
+    },
+    {
+      "task_id": "HumanEval/18",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def how_many_times(string: str, substring: str) -> int:\\n    count = 0\\n    for i in range(len(string) - len(substring) + 1):\\n        if string[i:i+len(substring)] == substring:\\n            count += 1\\n    return count"
+    },
+    {
+      "task_id": "HumanEval/19",
+      "public_passed": 3,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List\\n\\ndef sort_numbers(numbers: str) -> str:\\n    from typing import List\\n\\n    def parse_number(s: str) -> int:\\n        if not s or s not in \"0123456789\":\\n            return 0\\n        value = "
+    },
+    {
+      "task_id": "HumanEval/20",
+      "public_passed": 1,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\nfrom typing import List, Tuple\\n\\ndef find_closest_elements(numbers: List[float]) -> Tuple[float, float]:\\n    if not numbers or len(numbers) < 2:\\n        return (numbers[0], numbers[-1])\\n\\n    sorted_numbers = sor"
+    },
+    {
+      "task_id": "HumanEval/21",
+      "public_passed": 0,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\ndef rescale_to_unit(numbers: List[float]) -> List[float]:\\n    if not numbers or len(numbers) < 2:\\n        return numbers\\n    return [x / (max_num - min_num) for x in numbers]\\n```"
+    },
+    {
+      "task_id": "HumanEval/22",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "from typing import List, Any\\n\\ndef filter_integers(values: List[Any]) -> List[int]:\\n    return [v for v in values if isinstance(v, int)]"
+    },
+    {
+      "task_id": "HumanEval/23",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def strlen(string: str) -> int:\\n    return len(string)"
+    }
+  ],
+  "samples_file": "results/humaneval_evo/grow_evo_16_23.jsonl"
+}

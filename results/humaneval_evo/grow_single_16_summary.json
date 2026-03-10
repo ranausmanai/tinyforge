@@ -1,0 +1,178 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 0,
+  "max_tasks": 16,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/0",
+    "HumanEval/1",
+    "HumanEval/2",
+    "HumanEval/3",
+    "HumanEval/4",
+    "HumanEval/5",
+    "HumanEval/6",
+    "HumanEval/7",
+    "HumanEval/8",
+    "HumanEval/9",
+    "HumanEval/10",
+    "HumanEval/11",
+    "HumanEval/12",
+    "HumanEval/13",
+    "HumanEval/14",
+    "HumanEval/15"
+  ],
+  "public_passed": 12,
+  "public_total": 63,
+  "results": [
+    {
+      "task_id": "HumanEval/0",
+      "public_passed": 0,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\\n    \"\"\" Check if in given list of numbers, are any two numbers closer to each other than\\n    given threshold.\\n    >>> has_close_elements(["
+    },
+    {
+      "task_id": "HumanEval/1",
+      "public_passed": 0,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def separate_paren_groups(paren_string: str) -> List[str]:\\n    \"\"\" Input to this function is a string containing multiple groups of nested parentheses. Your goal is to\\n    separate those group into separate strings and r"
+    },
+    {
+      "task_id": "HumanEval/2",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef truncate_number(number: float) -> float:\\n    return number % 1.0\\n```"
+    },
+    {
+      "task_id": "HumanEval/3",
+      "public_passed": 0,
+      "public_total": 6,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef below_zero(operations: List[int]) -> bool:\\n    \"\"\" You're given a list of deposit and withdrawal operations on a bank account that starts with\\n    zero balance. Your task is to detect if at any point the ba"
+    },
+    {
+      "task_id": "HumanEval/4",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\nfrom typing import List\\n\\ndef mean_absolute_deviation(numbers: List[float]) -> float:\\n    \"\"\" For a given list of input numbers, calculate Mean Absolute Deviation\\n    around the mean of this dataset.\\n    MAD = a"
+    },
+    {
+      "task_id": "HumanEval/5",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\\n    result = []\\n    for num in numbers:\\n        result.append(num)\\n        result.append(delimeter)\\n    return result\\n```"
+    },
+    {
+      "task_id": "HumanEval/6",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef parse_nested_parens(paren_string: str) -> List[int]:\\n    \"\"\" Input to this function is a string represented multiple groups for nested parentheses separated by spaces.\\n    For each of the group, output the "
+    },
+    {
+      "task_id": "HumanEval/7",
+      "public_passed": 0,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def filter_by_substring(strings: List[str], substring: str) -> List[str]:\\n    return [s for s in strings if substring in s]"
+    },
+    {
+      "task_id": "HumanEval/8",
+      "public_passed": 0,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\\n    \"\"\" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.\\n    Empty sum should be equal to 0 a"
+    },
+    {
+      "task_id": "HumanEval/9",
+      "public_passed": 0,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def rolling_max(numbers: List[int]) -> List[int]:\\n    \"\"\" From a given list of integers, generate a list of rolling maximum element found until given moment in the sequence.\\n    >>> rolling_max([1, 2, 3, 2, 3, 4, 2])\\n   "
+    },
+    {
+      "task_id": "HumanEval/10",
+      "public_passed": 2,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_palindrome(string: str) -> bool:\\n    return string == string[::-1]\\n\\ndef make_palindrome(string: str) -> str:\\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\\n    Algorithm idea is simple:\\n "
+    },
+    {
+      "task_id": "HumanEval/11",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def string_xor(a: str, b: str) -> str:\\n    return ''.join([c ^ ('1' if c == '0' else '0') for c in a + b])"
+    },
+    {
+      "task_id": "HumanEval/12",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def longest(strings: List[str]) -> Optional[str]:\\n    \"\"\"\\n    Returns the longest string from the list.\\n    If there are multiple strings of the same length, returns the first one.\\n    If the list is empty, returns None."
+    },
+    {
+      "task_id": "HumanEval/13",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def greatest_common_divisor(a: int, b: int) -> int:\\n    \"\"\" Return a greatest common divisor of two integers a and b\\n    >>> greatest_common_divisor(3, 5)\\n    1\\n    >>> greatest_common_divisor(25, 15)\\n    5\\n    \"\"\"\\n    r"
+    },
+    {
+      "task_id": "HumanEval/14",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def all_prefixes(string: str) -> List[str]:\\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\\n    >>> all_prefixes('abc')\\n    ['a', 'ab', 'abc']\\n    \"\"\"\\n    prefixes = []\\n    for i in range"
+    },
+    {
+      "task_id": "HumanEval/15",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def string_sequence(n: int) -> str:\\n    return \" \".join([str(i) for i in range(n)])"
+    }
+  ],
+  "samples_file": "results/humaneval_evo/grow_single_16.jsonl"
+}

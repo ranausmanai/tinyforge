@@ -1,0 +1,28 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 0,
+  "max_tasks": 1,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/0"
+  ],
+  "public_passed": 0,
+  "public_total": 7,
+  "results": [
+    {
+      "task_id": "HumanEval/0",
+      "public_passed": 0,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\\n    \"\"\" Check if in given list of numbers, are any two numbers closer to each other than\\n    given threshold.\\n    >>> has_close_elements(["
+    }
+  ],
+  "samples_file": "results/humaneval_evo_smoke/smoke_grow_single.jsonl"
+}

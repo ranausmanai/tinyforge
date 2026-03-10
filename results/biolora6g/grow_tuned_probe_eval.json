@@ -1,0 +1,45 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "task_pass_rate": 0.5,
+  "test_pass_rate": 0.5833333333333334,
+  "task_passed": 2,
+  "task_total": 4,
+  "test_passed": 7,
+  "test_total": 12,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef sum_even_numbers(nums):\\n    \"\"\"\\n    Returns the sum of all even integers in the list `nums`.\\n    \"\"\"\\n    return sum(x for x in nums if x % 2 == 0)\\n```"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: TypeError(\"argument of type 'int' is not iterable\"); test#1: TypeError(\"argument of type 'int' is not iterable\"); test#2: TypeError(\"argument of type 'int' is not iterable\")",
+      "completion_preview": "```python\\ndef first_unique_char(s: str) -> int:\\n    \"\"\"\\n    Returns the index of the first non-repeating character in string `s`,\\n    or -1 if none exists.\\n    \"\"\"\\n    if not s:\\n        return -1\\n\\n    last_index = -1\\n    for i, c in enumera"
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef is_anagram(a, b):\\n    \"\"\"\\n    Returns True if a and b are anagrams (after lowercasing and removing spaces).\\n    \"\"\"\\n    return set(a.lower().replace(' ', '')) == set(b.lower().replace(' ', ''))\\n```"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=1, got=2; test#2: expected=0, got=-1",
+      "completion_preview": "```python\\ndef binary_search_first(nums, target):\\n    \"\"\"\\n    Returns the index of the first occurrence of `target` in `nums`,\\n    or -1 if `target` is not found.\\n    \"\"\"\\n    left = 0\\n    right = len(nums) - 1\\n\\n    while left < right:\\n      "
+    }
+  ]
+}

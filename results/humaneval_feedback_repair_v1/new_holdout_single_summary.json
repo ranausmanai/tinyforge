@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_feedback_repair_v1/adapter",
+  "seed": 1337,
+  "start_task": 56,
+  "max_tasks": 8,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/56",
+    "HumanEval/57",
+    "HumanEval/58",
+    "HumanEval/59",
+    "HumanEval/60",
+    "HumanEval/61",
+    "HumanEval/62",
+    "HumanEval/63"
+  ],
+  "public_passed": 32,
+  "public_total": 58,
+  "results": [
+    {
+      "task_id": "HumanEval/56",
+      "public_passed": 4,
+      "public_total": 12,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def correct_bracketing(brackets: str) -> bool:\\n    \"\"\"\\n    Check if every opening bracket has a corresponding closing bracket.\\n    Returns True if balanced, False otherwise.\\n    \"\"\"\\n    stack = []\\n    for char in bracket"
+    },
+    {
+      "task_id": "HumanEval/57",
+      "public_passed": 5,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def monotonic(l: list):\\n    if not l:\\n        return True\\n    for i in range(len(l) - 1):\\n        if l[i] < l[i + 1]:\\n            return False\\n        if l[i] > l[i + 1]:\\n            return True\\n    return True"
+    },
+    {
+      "task_id": "HumanEval/58",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def common(l1: list, l2: list):\\n    return sorted(set(l1) & set(l2))"
+    },
+    {
+      "task_id": "HumanEval/59",
+      "public_passed": 1,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def largest_prime_factor(n: int) -> int:\\n    \"\"\"Return the largest prime factor of n. Assume n > 1 and is not a prime.\\n    >>> largest_prime_factor(13195)\\n    29\\n    >>> largest_prime_factor(2048)\\n    2\\n    \"\"\"\\n    if n "
+    },
+    {
+      "task_id": "HumanEval/60",
+      "public_passed": 5,
+      "public_total": 5,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "generalize",
+      "preview": "def sum_to_n(n: int) -> int:\\n    return n * (n + 1) // 2"
+    },
+    {
+      "task_id": "HumanEval/61",
+      "public_passed": 12,
+      "public_total": 12,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "generalize",
+      "preview": "def correct_bracketing(brackets: str) -> bool:\\n    \"\"\"\\n    Returns True if every opening bracket '(' has a corresponding closing bracket ')'.\\n    \"\"\"\\n    stack = []\\n    for char in brackets:\\n        if char == '(':\\n     "
+    },
+    {
+      "task_id": "HumanEval/62",
+      "public_passed": 0,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def derivative(xs: list):\\n    \"\"\" xs represent coefficients of a polynomial.\\n    xs[0] + xs[1] * x + xs[2] * x^2 + ....\\n     Return derivative of this polynomial in the same form.\\n    >>> derivative([3, 1, 2, 4, 5])\\n    "
+    },
+    {
+      "task_id": "HumanEval/63",
+      "public_passed": 1,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef fibfib(n: int) -> int:\\n    if n <= 2:\\n        return 0\\n    elif n == 3:\\n        return 1\\n    else:\\n        a = 0\\n        b = 0\\n        c = 1\\n        for i in range(3, n + 1):\\n            a = b\\n            b"
+    }
+  ],
+  "samples_file": "results/humaneval_feedback_repair_v1/new_holdout_single.jsonl"
+}

@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/72": [
+      {
+        "task_id": "HumanEval/72",
+        "solution": "def will_it_fly(q, w):\n    return sum(q) <= w and q == q[::-1]",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/73": [
+      {
+        "task_id": "HumanEval/73",
+        "solution": "def smallest_change(arr):\n    from collections import Counter\n    counts = Counter(arr)\n    min_changes = 0\n    for count in counts:\n        if count > 1:\n            min_changes += (count - 1)\n    return min_changes",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/74": [
+      {
+        "task_id": "HumanEval/74",
+        "solution": "def total_match(lst1, lst2):\n    total1 = sum(len(s) for s in lst1)\n    total2 = sum(len(s) for s in lst2)\n    if total1 < total2: return lst1\n    return lst1 if total1 == total2 else lst2",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/75": [
+      {
+        "task_id": "HumanEval/75",
+        "solution": "def is_multiply_prime(a):\n    if a < 0 or a == 0 or a == 1:\n        return False\n    for p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]:\n        if p * p <= a and a % p == 0:\n            return True\n    return False",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/76": [
+      {
+        "task_id": "HumanEval/76",
+        "solution": "def is_simple_power(x, n):\n    return int(x**n) == x",
+        "base_status": "fail",
+        "plus_status": "timeout",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/77": [
+      {
+        "task_id": "HumanEval/77",
+        "solution": "def iscube(a):\n    return a ** 3 == a",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/78": [
+      {
+        "task_id": "HumanEval/78",
+        "solution": "def hex_key(num):\n    if not num or num == \"\":\n        return 0\n    s = str(num)\n    count = 0\n    for c in s:\n        if c in \"0123456789ABCDEF\":\n            if int(c) in [2, 3, 5, 7, 11, 13]:\n                count += 1\n    return count",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/79": [
+      {
+        "task_id": "HumanEval/79",
+        "solution": "def decimal_to_binary(decimal):\n    return \"db\" + bin(decimal)[2:] + \"db\"",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

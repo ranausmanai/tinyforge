@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/72": [
+      {
+        "task_id": "HumanEval/72",
+        "solution": "def will_it_fly(q, w):\n    return q == q[::-1] and sum(q) <= w",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/73": [
+      {
+        "task_id": "HumanEval/73",
+        "solution": "def smallest_change(arr):\n    n = len(arr)\n    min_changes = 0\n    for i in range(n):\n        if arr[i] < arr[n-1-i]:\n            min_changes += 1\n    return min_changes",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/74": [
+      {
+        "task_id": "HumanEval/74",
+        "solution": "def total_match(lst1, lst2):\n    return lst1 if len(lst1) < len(lst2) else lst2",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/75": [
+      {
+        "task_id": "HumanEval/75",
+        "solution": "def is_multiply_prime(a):\n    if not (3 <= a <= 100):\n        return False\n    return True",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/76": [
+      {
+        "task_id": "HumanEval/76",
+        "solution": "def is_simple_power(x, n):\n    return x == pow(n, int(n))",
+        "base_status": "fail",
+        "plus_status": "timeout",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/77": [
+      {
+        "task_id": "HumanEval/77",
+        "solution": "def iscube(a):\n    '''\n    Write a function that takes an integer a and returns True\n    if this integer is a cube of some integer number.\n    Note: you may assume the input is always valid.\n    Examples:\n    iscube(1) ==> True\n    iscube(2) ==> False\n    iscube(-1) ==> True\n    iscube(64) ==> True\n    iscube(0) ==> True\n    iscube(180) ==> False\n    '''\n    if a < 0:\n        return True\n    if a == 0:\n        return True\n    for n in range(1, int(a**0.5) + 1):\n        if n**3 == a:\n            return True\n    return False",
+        "base_status": "pass",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/78": [
+      {
+        "task_id": "HumanEval/78",
+        "solution": "def hex_key(num: str) -> int:\n    \"\"\"\n    Function that counts the number of prime hexadecimal digits in the input string.\n    We iterate through each character.\n    \"\"\"\n    count = 0\n    for char in num:\n        if char.isalpha():\n            hex_digit = char\n            # Convert hex digit to integer value\n            val = int(hex_digit, 16)\n            # Check if the integer value is prime\n            if is_prime(val):\n                count += 1\n    return count\n\ndef is_prime(n: int) -> bool:\n    \"\"\"Check if a number is prime.\"\"\"\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/79": [
+      {
+        "task_id": "HumanEval/79",
+        "solution": "def decimal_to_binary(decimal):\n    return f\"db{str(bin(decimal))[2:]}db\"",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 32,
+  "max_tasks": 8,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/32",
+    "HumanEval/33",
+    "HumanEval/34",
+    "HumanEval/35",
+    "HumanEval/36",
+    "HumanEval/37",
+    "HumanEval/38",
+    "HumanEval/39"
+  ],
+  "public_passed": 7,
+  "public_total": 234,
+  "results": [
+    {
+      "task_id": "HumanEval/32",
+      "public_passed": 0,
+      "public_total": 100,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def find_zero(xs: list):\\n    \"\"\" xs are coefficients of a polynomial.\\n    find_zero find x such that poly(x) = 0.\\n    find_zero returns only only zero point, even if there are many.\\n    Moreover, find_zero only takes lis"
+    },
+    {
+      "task_id": "HumanEval/33",
+      "public_passed": 2,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def sort_third(l: list):\\n    \"\"\"This function takes a list l and returns a list l' such that\\n    l' is identical to l in the indicies that are not divisible by three, while its values at the indicies that are divisible b"
+    },
+    {
+      "task_id": "HumanEval/34",
+      "public_passed": 1,
+      "public_total": 1,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def unique(l: list):\\n    \"\"\"Return sorted unique elements in a list\\n    >>> unique([5, 3, 5, 2, 3, 3, 9, 0, 123])\\n    [0, 2, 3, 5, 9, 123]\\n    \"\"\"\\n    return sorted(list(set(l)))"
+    },
+    {
+      "task_id": "HumanEval/35",
+      "public_passed": 2,
+      "public_total": 2,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def max_element(l: list):\\n    return max(l)"
+    },
+    {
+      "task_id": "HumanEval/36",
+      "public_passed": 1,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def fizz_buzz(n: int) -> int:\\n    count = 0\\n    for i in range(1, n + 1):\\n        if i % 11 == 0 or i % 13 == 0:\\n            if i % 7 == 0:\\n                count += 1\\n    return count"
+    },
+    {
+      "task_id": "HumanEval/37",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def sort_even(l: list):\\n    \"\"\"This function takes a list l and returns a list l' such that\\n    l' is identical to l in the odd indicies, while its values at the even indicies are equal\\n    to the values of the even indi"
+    },
+    {
+      "task_id": "HumanEval/38",
+      "public_passed": 0,
+      "public_total": 100,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def decode_cyclic(s: str):\\n    \"\"\"\\n    takes as input string encoded with encode_cyclic function. Returns decoded string.\\n    \"\"\"\\n    return \"\".join(groups)"
+    },
+    {
+      "task_id": "HumanEval/39",
+      "public_passed": 1,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def prime_fib(n: int) -> int:\\n    \"\"\"\\n    Returns the n-th Fibonacci number that is also prime.\\n    \"\"\"\\n    fib = [2]\\n    while len(fib) < n:\\n        fib.append(fib[-1] + fib[-2])\\n    \\n    for i in range(len(fib)):\\n     "
+    }
+  ],
+  "samples_file": "results/humaneval_selftrain_v2/base_holdout_single.jsonl"
+}

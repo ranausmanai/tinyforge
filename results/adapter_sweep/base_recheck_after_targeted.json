@@ -1,0 +1,77 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "task_pass_rate": 0.25,
+  "test_pass_rate": 0.5,
+  "task_passed": 2,
+  "task_total": 8,
+  "test_passed": 12,
+  "test_total": 24,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "def sum_even_numbers(nums):\\n    return sum(x for x in nums if x % 2 == 0)"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#1: expected=-1, got=False; test#2: expected=1, got=False",
+      "completion_preview": "def first_unique_char(s):\\n    return s.count('') == 0 and len(set(s)) == 1 and 0 in range(len(s))"
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=True, got=False; test#2: expected=True, got=False",
+      "completion_preview": "def is_anagram(a, b):\\n    return a.lower().replace(\" \", \"\").lower() == b.lower().replace(\" \", \"\").lower()"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: timeout; test#1: timeout",
+      "completion_preview": "def binary_search_first(nums, target):\\n    left = 0\\n    right = len(nums) - 1\\n    while left < right:\\n        mid = (left + right) // 2\\n        if nums[mid] < target:\\n            left = mid\\n        else:\\n            right = mid\\n    return l"
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=[[1, 6], [8, 10], [15, 18]], got=[6, 10, 18, [15, 18]]; test#1: expected=[[1, 5]], got=[5, [4, 5]]",
+      "completion_preview": "def merge_intervals(intervals):\\n    if not intervals:\\n        return []\\n\\n    sorted_intervals = sorted(intervals, key=lambda x: (x[0], x[1]))\\n\\n    merged = [intervals[0]]\\n    for i in range(1, len(intervals)):\\n        left = intervals[i][0]"
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "def two_sum_indices(nums, target):\\n    n = len(nums)\\n    for i in range(n):\\n        for j in range(i + 1, n):\\n            if nums[i] + nums[j] == target:\\n                return [i, j]\\n    return []"
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: expected=['1', '2', 'Fizz', '4', 'Buzz'], got=['3', '5']; test#1: expected=['1'], got=[]; test#2: expected=['1', '2', 'Fizz', '4', 'Buzz', 'Fizz', '7', '8', 'Fizz', 'Buzz', '11', 'Fizz', '13', '14', 'FizzBuzz'], got=['3', '5', '6', '9', '10', '12', '15']",
+      "completion_preview": "def fizzbuzz_list(n):\\n    return [str(x) for x in range(1, n + 1) if x % 3 == 0 or x % 5 == 0 or x % 15 == 0]"
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#1: expected=False, got=True",
+      "completion_preview": "def valid_parentheses(s):\\n    stack = []\\n    for char in s:\\n        if char == '(':\\n            stack.append(')')\\n        elif char == ')':\\n            if not stack:\\n                return False\\n            stack.pop()\\n    return len(stack)"
+    }
+  ]
+}

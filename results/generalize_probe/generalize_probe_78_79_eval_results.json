@@ -1,0 +1,25 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/78": [
+      {
+        "task_id": "HumanEval/78",
+        "solution": "def hex_key(num):\n    if not num or num == \"\":\n        return 0\n    \n    hex_digits = set(\"012345678ABCDEF\")\n    primes = set(\"2357\")  # Note: 2 is not in the set above as per the problem statement, only primes > 1.\n    \n    count = 0\n    for d in num:\n        if d in hex_digits:\n            if d in primes:\n                count += 1\n    \n    return count",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/79": [
+      {
+        "task_id": "HumanEval/79",
+        "solution": "def decimal_to_binary(decimal):\n    \"\"\"Convert a decimal number to binary string with prefix and suffix characters.\n    The function returns a string in the format \"db\" + binary_digits + \"db\".\n    \"\"\"\n    return f\"db{bin(decimal)[2:]}db\"",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

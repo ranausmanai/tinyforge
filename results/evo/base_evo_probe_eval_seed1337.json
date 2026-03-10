@@ -1,0 +1,99 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "seed": 1337,
+  "task_passed": 3,
+  "task_total": 8,
+  "task_pass_rate": 0.375,
+  "test_passed": 16,
+  "test_total": 24,
+  "test_pass_rate": 0.6666666666666666,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def sum_even_numbers(nums):\\n    return sum(n for n in nums if n % 2 == 0)"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=0, got=-1; test#2: expected=1, got=-1",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "completion_preview": "def first_unique_char(s):\\n    if len(s) == 0:\\n        return -1\\n    for i in range(len(s)):\\n        if s[i] not in s:\\n            return i\\n    return -1"
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "completion_preview": "```python\\ndef is_anagram(a, b):\\n    return set(a.lower().replace(' ', '')) == set(b.lower().replace(' ', ''))\\n```"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#1: expected=-1, got=2",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "completion_preview": "```python\\ndef binary_search_first(nums, target):\\n    left = 0\\n    right = len(nums) - 1\\n    while left < right:\\n        mid = (left + right) // 2\\n        if nums[mid] < target:\\n            left = mid + 1\\n        else:\\n  "
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: AttributeError(\"'list' object has no attribute 'end'\"); test#1: AttributeError(\"'list' object has no attribute 'end'\")",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "completion_preview": "```python\\ndef merge_intervals(intervals):\\n    if not intervals:\\n        return []\\n    merged = []\\n    for i in range(len(intervals)):\\n        for j in range(i + 1, len(intervals)):\\n            if intervals[i + 1].end >= "
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def two_sum_indices(nums, target):\\n    n = len(nums)\\n    for i in range(n):\\n        for j in range(i + 1, n):\\n            if nums[i] + nums[j] == target:\\n                return [i, j]\\n    return []"
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=['1', '2', 'Fizz', '4', 'Buzz'], got=['1', '2', '4']; test#2: expected=['1', '2', 'Fizz', '4', 'Buzz', 'Fizz', '7', '8', 'Fizz', 'Buzz', '11', 'Fizz', '13', '14', 'FizzBuzz'], got=['1', '2', '4', '6', '7', '8', '9', '10', '11', '12', '13', '14']",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def fizzbuzz_list(n):\\n    return [str(i) for i in range(1, n+1) if i not in [3, 5, 15]]"
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: expected=True, got=False",
+      "best_generation": 0,
+      "best_source": "seed",
+      "completion_preview": "def valid_parentheses(s):\\n    stack = []\\n    for ch in s:\\n        if ch == '(':\\n            stack.append(ch)\\n        elif ch == ')':\\n            if not stack or stack[-1] == '(':\\n                return False\\n            "
+    }
+  ]
+}

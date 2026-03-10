@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/40": [
+      {
+        "task_id": "HumanEval/40",
+        "solution": "def triples_sum_to_zero(l: list):\n    for i in range(len(l)):\n        for j in range(len(l)):\n            for k in range(len(l)):\n                if i < j < k and l[i] + l[j] + l[k] == 0:\n                    return True\n    return False",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/41": [
+      {
+        "task_id": "HumanEval/41",
+        "solution": "def car_race_collision(n: int):\n    return n * n // 2",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/42": [
+      {
+        "task_id": "HumanEval/42",
+        "solution": "def incr_list(l: list):\n    return [x + 1 for x in l]",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/43": [
+      {
+        "task_id": "HumanEval/43",
+        "solution": "def pairs_sum_to_zero(l):\n    return sum(l) == 0",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/44": [
+      {
+        "task_id": "HumanEval/44",
+        "solution": "def change_base(x: int, base: int) -> str:\n    if base == 10:\n        return str(x)\n    if x == 0:\n        return '0'\n    result = []\n    while x > 0:\n        result.append(x % base)\n        x = x // base\n    result.reverse()\n    return ''.join(map(str, result))",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/45": [
+      {
+        "task_id": "HumanEval/45",
+        "solution": "def triangle_area(a, h):\n    return 0.5 * a * h",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/46": [
+      {
+        "task_id": "HumanEval/46",
+        "solution": "def fib4(n: int) -> int:\n    if n == 0 or n == 1:\n        return 0\n    elif n == 2:\n        return 2\n    elif n == 3:\n        return 0\n    else:\n        return fib4(n - 1) + fib4(n - 2) + fib4(n - 3) + fib4(n - 4)",
+        "base_status": "pass",
+        "plus_status": "timeout",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/47": [
+      {
+        "task_id": "HumanEval/47",
+        "solution": "def median(l: list):\n    if not l:\n        return 0.0\n    sorted_l = sorted(l)\n    n = len(sorted_l)\n    if n % 2 == 1:\n        return sorted_l[n // 2]\n    else:\n        return (sorted_l[n // 2 - 1] + sorted_l[n // 2]) / 2.0",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

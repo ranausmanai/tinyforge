@@ -1,0 +1,25 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/72": [
+      {
+        "task_id": "HumanEval/72",
+        "solution": "def will_it_fly(q, w):\n    return q == q[::-1] and sum(q) <= w",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/73": [
+      {
+        "task_id": "HumanEval/73",
+        "solution": "def smallest_change(arr):\n    from collections import Counter\n    count = Counter(arr)\n    min_count = min(count.values())\n    return min_count",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

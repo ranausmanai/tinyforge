@@ -1,0 +1,21 @@
+# Mutation A: prioritize stability
+train: true
+fine_tune_type: lora
+optimizer: adafactor
+
+num_layers: 2
+batch_size: 1
+iters: 40
+val_batches: 2
+learning_rate: 1.6e-6
+steps_per_report: 10
+steps_per_eval: 20
+grad_accumulation_steps: 2
+max_seq_length: 192
+grad_checkpoint: true
+save_every: 20
+
+lora_parameters:
+  rank: 4
+  dropout: 0.0
+  scale: 8.0

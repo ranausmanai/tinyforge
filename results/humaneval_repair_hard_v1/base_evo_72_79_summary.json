@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 72,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/72",
+    "HumanEval/73",
+    "HumanEval/74",
+    "HumanEval/75",
+    "HumanEval/76",
+    "HumanEval/77",
+    "HumanEval/78",
+    "HumanEval/79"
+  ],
+  "public_passed": 43,
+  "public_total": 70,
+  "results": [
+    {
+      "task_id": "HumanEval/72",
+      "public_passed": 6,
+      "public_total": 6,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def will_it_fly(q, w):\\n    \"\"\"\\n    Returns True if q is balanced (palindrome list) and sum <= w, else False.\\n    \"\"\"\\n    s = sum(q)\\n    if len(q) == 1:\\n        return s <= w\\n    if len(q) > 2:\\n        return s <= w and q"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "public_passed": 3,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\ndef smallest_change(arr):\\n    n = len(arr)\\n    if n == 0:\\n        return 0\\n    count = 0\\n    for i in range(n):\\n        while arr[i] < count:\\n            count = arr[i]\\n        while arr[i] > count:\\n           "
+    },
+    {
+      "task_id": "HumanEval/74",
+      "public_passed": 8,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def total_match(lst1, lst2):\\n    if not lst1 and not lst2:\\n        return []\\n    return list(lst1) if len(lst1) < len(lst2) else list(lst2)"
+    },
+    {
+      "task_id": "HumanEval/75",
+      "public_passed": 3,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\ndef is_multiply_prime(a):\\n    if a < 2 or a > 100:\\n        return False\\n    if not (a % 2 == 0):\\n        return False\\n    if not (a % 3 == 0):\\n        return False\\n    return True\\n```"
+    },
+    {
+      "task_id": "HumanEval/76",
+      "public_passed": 6,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def is_simple_power(x, n):\\n    return x**n == x"
+    },
+    {
+      "task_id": "HumanEval/77",
+      "public_passed": 11,
+      "public_total": 16,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def iscube(a):\\n    \"\"\"\\n    Write a function that takes an integer a and returns True if this is a cube of some integer number.\\n    Note: you may assume the input is always valid.\\n    Examples:\\n    iscube(1) ==> True\\n    "
+    },
+    {
+      "task_id": "HumanEval/78",
+      "public_passed": 3,
+      "public_total": 13,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def hex_key(num):\\n    \"\"\"Count the number of prime hexadecimal digits in the string.\"\"\"\\n    count = 0\\n    for digit in num:\\n        # Check if digit is prime\\n        if digit in \"2357BDEF0\":\\n            count += 1\\n    re"
+    },
+    {
+      "task_id": "HumanEval/79",
+      "public_passed": 3,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def decimal_to_binary(decimal):\\n    \"\"\"Converts a decimal integer to its binary representation, formatted as 'db' prefix and suffix.\\n    Returns a string in the format 'db' + binary_digits + 'db'.\\n    \"\"\"\\n    binary_str "
+    }
+  ],
+  "samples_file": "results/humaneval_repair_hard_v1/base_evo_72_79.jsonl"
+}

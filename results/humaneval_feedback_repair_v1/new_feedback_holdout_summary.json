@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_feedback_repair_v1/adapter",
+  "seed": 1338,
+  "start_task": 56,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/56",
+    "HumanEval/57",
+    "HumanEval/58",
+    "HumanEval/59",
+    "HumanEval/60",
+    "HumanEval/61",
+    "HumanEval/62",
+    "HumanEval/63"
+  ],
+  "public_passed": 47,
+  "public_total": 58,
+  "results": [
+    {
+      "task_id": "HumanEval/56",
+      "public_passed": 12,
+      "public_total": 12,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def correct_bracketing(brackets: str) -> bool:\\n    \"\"\"\\n    Check if every opening bracket has a corresponding closing bracket.\\n    \"\"\"\\n    stack = []\\n    for char in brackets:\\n        if char in \"<()\":\\n            stack."
+    },
+    {
+      "task_id": "HumanEval/57",
+      "public_passed": 6,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def monotonic(l: list):\\n    return all(l[i] < l[i+1] for i in range(len(l)-1)) or all(l[i] > l[i+1] for i in range(len(l)-1))"
+    },
+    {
+      "task_id": "HumanEval/58",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def common(l1: list, l2: list):\\n    unique_elements = set(l1) & set(l2)\\n    return sorted(list(unique_elements))"
+    },
+    {
+      "task_id": "HumanEval/59",
+      "public_passed": 5,
+      "public_total": 5,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def largest_prime_factor(n: int) -> int:\\n    if n <= 1:\\n        return 0\\n    if n == 2:\\n        return 2\\n    if n % 2 == 0:\\n        return largest_prime_factor(n // 2)\\n    for i in range(3, int(n**0.5) + 1, 2):\\n        i"
+    },
+    {
+      "task_id": "HumanEval/60",
+      "public_passed": 5,
+      "public_total": 5,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def sum_to_n(n: int) -> int:\\n    return n * (n + 1) // 2"
+    },
+    {
+      "task_id": "HumanEval/61",
+      "public_passed": 12,
+      "public_total": 12,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def correct_bracketing(brackets: str):\\n    stack = []\\n    for char in brackets:\\n        if char == '(':\\n            stack.append(char)\\n        elif char == ')':\\n            if not stack:\\n                return False\\n    "
+    },
+    {
+      "task_id": "HumanEval/62",
+      "public_passed": 1,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def derivative(xs: list):\\n    return [xs[i] for i in range(len(xs) - 1)]"
+    },
+    {
+      "task_id": "HumanEval/63",
+      "public_passed": 2,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def fibfib(n: int) -> int:\\n    if n <= 1:\\n        return 0\\n    elif n == 2:\\n        return 1\\n    else:\\n        result = 0\\n        for i in range(2, n + 1):\\n            result += fibfib(i - 1) + fibfib(i - 2) + fibfib(i -"
+    }
+  ],
+  "samples_file": "results/humaneval_feedback_repair_v1/new_feedback_holdout.jsonl"
+}

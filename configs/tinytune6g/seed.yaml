@@ -1,0 +1,23 @@
+# TinyTune-6G seed phase: very low memory starter
+train: true
+fine_tune_type: lora
+optimizer: adafactor
+
+# Low-memory knobs
+num_layers: 2
+batch_size: 1
+iters: 40
+val_batches: 4
+learning_rate: 3e-6
+steps_per_report: 10
+steps_per_eval: 20
+grad_accumulation_steps: 4
+max_seq_length: 256
+grad_checkpoint: true
+save_every: 20
+
+# LoRA size (tiny to keep memory low)
+lora_parameters:
+  rank: 4
+  dropout: 0.0
+  scale: 8.0

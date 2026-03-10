@@ -1,0 +1,77 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/failure_driven_mixed/adapter",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "task_pass_rate": 0.25,
+  "test_pass_rate": 0.4583333333333333,
+  "task_passed": 2,
+  "task_total": 8,
+  "test_passed": 11,
+  "test_total": 24,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef sum_even_numbers(nums):\\n    return sum(x for x in nums if x % 2 == 0)\\n```"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: TypeError(\"argument of type 'int' is not iterable\"); test#1: TypeError(\"argument of type 'int' is not iterable\"); test#2: TypeError(\"argument of type 'int' is not iterable\")",
+      "completion_preview": "```python\\ndef first_unique_char(s: str) -> int:\\n    \"\"\"\\n    Returns the index of the first non-repeating character in string `s`,\\n    or -1 if none exists.\\n    \"\"\"\\n    if not s:\\n        return -1\\n\\n    last_index = -1\\n    for i, char in enum"
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=True, got=False; test#2: expected=True, got=False",
+      "completion_preview": "```python\\ndef is_anagram(a, b):\\n    return (a.lower() + \" \" + b.lower().replace(\" \", \"\") == a.lower().replace(\" \", \"\"))\\n```"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=1, got=2; test#2: expected=0, got=-1",
+      "completion_preview": "```python\\ndef binary_search_first(nums, target):\\n    left = 0\\n    right = len(nums) - 1\\n\\n    while left < right:\\n        mid = (left + right) // 2\\n        if nums[mid] < target:\\n            left = mid + 1\\n        elif nums[mid] > target:\\n  "
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=[[1, 6], [8, 10], [15, 18]], got=[[2, 3], [8, 10], [15, 18]]; test#1: expected=[[1, 5]], got=[[4, 4]]",
+      "completion_preview": "```python\\ndef merge_intervals(intervals):\\n    if not intervals:\\n        return []\\n\\n    # Sort intervals by start time\\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\\n\\n    merged = [sorted_intervals[0]]\\n    for i in range(1, len"
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef two_sum_indices(nums, target):\\n    n = len(nums)\\n    if n == 0:\\n        return []\\n    if n == 1:\\n        return []\\n\\n    # Use a dictionary to store the index of the value seen so far\\n    index_map = {}\\n    for i in range(n):\\n "
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: expected=['1', '2', 'Fizz', '4', 'Buzz'], got=['3', '5']; test#1: expected=['1'], got=[]; test#2: expected=['1', '2', 'Fizz', '4', 'Buzz', 'Fizz', '7', '8', 'Fizz', 'Buzz', '11', 'Fizz', '13', '14', 'FizzBuzz'], got=['3', '5', '6', '9', '10', '12', '15']",
+      "completion_preview": "```python\\ndef fizzbuzz_list(n):\\n    return [str(x) for x in range(1, n + 1) if x % 3 == 0 or x % 5 == 0 or x % 15 == 0]\\n```"
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#1: expected=False, got=True",
+      "completion_preview": "```python\\ndef valid_parentheses(s: str) -> bool:\\n    \"\"\"\\n    Check if a string is balanced and correctly nested parentheses.\\n    \\n    Args:\\n        s: A string containing parentheses characters.\\n        \\n      Returns:\\n        True if the p"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1337,
+  "start_task": 72,
+  "max_tasks": 8,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/72",
+    "HumanEval/73",
+    "HumanEval/74",
+    "HumanEval/75",
+    "HumanEval/76",
+    "HumanEval/77",
+    "HumanEval/78",
+    "HumanEval/79"
+  ],
+  "public_passed": 29,
+  "public_total": 70,
+  "results": [
+    {
+      "task_id": "HumanEval/72",
+      "public_passed": 4,
+      "public_total": 6,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def will_it_fly(q, w):\\n    return sum(q) <= w and len(q) == len(list(q))"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "public_passed": 3,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def smallest_change(arr):\\n    \"\"\"\\n    Given an array arr of integers, find the minimum number of elements that\\n    need to be changed to make the array palindromic. A palindromic array is an array that\\n    is read the sa"
+    },
+    {
+      "task_id": "HumanEval/74",
+      "public_passed": 9,
+      "public_total": 9,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def total_match(lst1, lst2):\\n    total1 = sum(len(s) for s in lst1)\\n    total2 = sum(len(s) for s in lst2)\\n    if total1 == total2:\\n        return lst1\\n    else:\\n        return lst1 if total1 < total2 else lst2"
+    },
+    {
+      "task_id": "HumanEval/75",
+      "public_passed": 2,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_multiply_prime(a):\\n    \"\"\"Write a function that returns true if the given number is the multiplication of 3 prime numbers and false otherwise.\\n    Knowing that (a) is less then 100.\\n    Example:\\n    is_multiply_pr"
+    },
+    {
+      "task_id": "HumanEval/76",
+      "public_passed": 0,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_simple_power(x, n):\\n    return n**int == x"
+    },
+    {
+      "task_id": "HumanEval/77",
+      "public_passed": 11,
+      "public_total": 16,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def iscube(a):\\n    if a < 0:\\n        return True\\n    if a == 0:\\n        return True\\n    if a > 0:\\n        return a ** 2 == a\\n    return False"
+    },
+    {
+      "task_id": "HumanEval/78",
+      "public_passed": 0,
+      "public_total": 13,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def hex_key(num):\\n    \"\"\"You have been tasked to write a function that receives \\n    a hexadecimal number as a string and counts the number of hexadecimal \\n    digits that are primes (prime number, or a prime, is a natur"
+    },
+    {
+      "task_id": "HumanEval/79",
+      "public_passed": 0,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def decimal_to_binary(decimal):\\n    \"\"\"You will be given a number in decimal form and your task is to convert it to\\n    binary format. The function should return a string, with each character representing a binary\\n    nu"
+    }
+  ],
+  "samples_file": "results/humaneval_repair_hard_v1/new_holdout_single.jsonl"
+}

@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 48,
+  "max_tasks": 8,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/48",
+    "HumanEval/49",
+    "HumanEval/50",
+    "HumanEval/51",
+    "HumanEval/52",
+    "HumanEval/53",
+    "HumanEval/54",
+    "HumanEval/55"
+  ],
+  "public_passed": 140,
+  "public_total": 244,
+  "results": [
+    {
+      "task_id": "HumanEval/48",
+      "public_passed": 7,
+      "public_total": 7,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_palindrome(text: str) -> bool:\\n    return text == text[::-1]"
+    },
+    {
+      "task_id": "HumanEval/49",
+      "public_passed": 7,
+      "public_total": 7,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def modp(n: int, p: int):\\n    \"\"\"Return 2^n modulo p (be aware of numerics).\\n    >>> modp(3, 5)\\n    3\\n    >>> modp(1101, 101)\\n    2\\n    >>> modp(0, 101)\\n    1\\n    >>> modp(3, 11)\\n    8\\n    >>> modp(100, 101)\\n    1\\n    \"\""
+    },
+    {
+      "task_id": "HumanEval/50",
+      "public_passed": 0,
+      "public_total": 100,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def decode_shift(s: str):\\n    \"\"\"\\n    takes as input string encoded with encode_shift function. Returns decoded string.\\n    \"\"\"\\n    return \"\".join([chr(((ord(ch) - ord(\"a\") + 5) % 26) + ord(\"a\")) for ch in s]"
+    },
+    {
+      "task_id": "HumanEval/51",
+      "public_passed": 7,
+      "public_total": 7,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def remove_vowels(text):\\n    return ''.join([c for c in text if c not in 'aeiouAEIOU'])"
+    },
+    {
+      "task_id": "HumanEval/52",
+      "public_passed": 6,
+      "public_total": 6,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def below_threshold(l: list, t: int):\\n    return all(x < t for x in l)"
+    },
+    {
+      "task_id": "HumanEval/53",
+      "public_passed": 105,
+      "public_total": 105,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def add(x: int, y: int) -> int:\\n    return x + y"
+    },
+    {
+      "task_id": "HumanEval/54",
+      "public_passed": 7,
+      "public_total": 7,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef same_chars(s0: str, s1: str):\\n    return set(s0) == set(s1)\\n```"
+    },
+    {
+      "task_id": "HumanEval/55",
+      "public_passed": 1,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def fib(n: int) -> int:\\n    \"\"\"Return n-th Fibonacci number.\\n    >>> fib(10)\\n    55\\n    >>> fib(1)\\n    1\\n    >>> fib(8)\\n    21\\n    \"\"\"\\n    if n <= 1:\\n        return 1\\n    return fib(n - 1) + fib(n - 2)"
+    }
+  ],
+  "samples_file": "results/humaneval_repair_v2/base_holdout_single.jsonl"
+}

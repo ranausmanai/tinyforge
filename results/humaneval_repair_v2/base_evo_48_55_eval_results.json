@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/48": [
+      {
+        "task_id": "HumanEval/48",
+        "solution": "def is_palindrome(text: str) -> bool:\n    return text == text[::-1]",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/49": [
+      {
+        "task_id": "HumanEval/49",
+        "solution": "def modp(n: int, p: int):\n    \"\"\"Return 2^n modulo p.\"\"\"\n    return pow(2, n, p)",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/50": [
+      {
+        "task_id": "HumanEval/50",
+        "solution": "def decode_shift(s: str):\n    \"\"\"\n    takes as input string encoded with encode_shift function. Returns decoded string.\n    \"\"\"\n    return \"\".join([ord(ch) - 5 + ord(\"a\") for ch in s])",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/51": [
+      {
+        "task_id": "HumanEval/51",
+        "solution": "def remove_vowels(text):\n    return ''.join([c for c in text if c not in 'aeiouAEIOU'])",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/52": [
+      {
+        "task_id": "HumanEval/52",
+        "solution": "def below_threshold(l: list, t: int):\n    return all(x < t for x in l)",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/53": [
+      {
+        "task_id": "HumanEval/53",
+        "solution": "def add(x: int, y: int):\n    return x + y",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/54": [
+      {
+        "task_id": "HumanEval/54",
+        "solution": "def same_chars(s0: str, s1: str):\n    return set(s0) == set(s1)",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/55": [
+      {
+        "task_id": "HumanEval/55",
+        "solution": "def fib(n: int) -> int:\n    if n <= 1:\n        return n\n    return fib(n - 1) + fib(n - 2)",
+        "base_status": "pass",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

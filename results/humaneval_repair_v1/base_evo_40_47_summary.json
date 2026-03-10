@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 40,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/40",
+    "HumanEval/41",
+    "HumanEval/42",
+    "HumanEval/43",
+    "HumanEval/44",
+    "HumanEval/45",
+    "HumanEval/46",
+    "HumanEval/47"
+  ],
+  "public_passed": 42,
+  "public_total": 50,
+  "results": [
+    {
+      "task_id": "HumanEval/40",
+      "public_passed": 9,
+      "public_total": 9,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def triples_sum_to_zero(l: list):\\n    for i in range(len(l)):\\n        for j in range(len(l)):\\n            for k in range(len(l)):\\n                if i < j < k and l[i] + l[j] + l[k] == 0:\\n                    return True\\n"
+    },
+    {
+      "task_id": "HumanEval/41",
+      "public_passed": 0,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def car_race_collision(n: int):\\n    return n * n // 2"
+    },
+    {
+      "task_id": "HumanEval/42",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def incr_list(l: list):\\n    return [x + 1 for x in l]"
+    },
+    {
+      "task_id": "HumanEval/43",
+      "public_passed": 6,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def pairs_sum_to_zero(l):\\n    return sum(l) == 0"
+    },
+    {
+      "task_id": "HumanEval/44",
+      "public_passed": 12,
+      "public_total": 12,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\ndef change_base(x: int, base: int) -> str:\\n    if base == 10:\\n        return str(x)\\n    if x == 0:\\n        return '0'\\n    result = []\\n    while x > 0:\\n        result.append(x % base)\\n        x = x // base\\n    r"
+    },
+    {
+      "task_id": "HumanEval/45",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def triangle_area(a, h):\\n    return 0.5 * a * h"
+    },
+    {
+      "task_id": "HumanEval/46",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\ndef fib4(n: int) -> int:\\n    if n == 0 or n == 1:\\n        return 0\\n    elif n == 2:\\n        return 2\\n    elif n == 3:\\n        return 0\\n    else:\\n        return fib4(n - 1) + fib4(n - 2) + fib4(n - 3) + fib4(n -"
+    },
+    {
+      "task_id": "HumanEval/47",
+      "public_passed": 5,
+      "public_total": 5,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def median(l: list):\\n    if not l:\\n        return 0.0\\n    sorted_l = sorted(l)\\n    n = len(sorted_l)\\n    if n % 2 == 1:\\n        return sorted_l[n // 2]\\n    else:\\n        return (sorted_l[n // 2 - 1] + sorted_l[n // 2]) /"
+    }
+  ],
+  "samples_file": "results/humaneval_repair_v1/base_evo_40_47.jsonl"
+}

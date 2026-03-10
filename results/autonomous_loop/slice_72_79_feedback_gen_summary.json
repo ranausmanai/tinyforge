@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1339,
+  "start_task": 72,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/72",
+    "HumanEval/73",
+    "HumanEval/74",
+    "HumanEval/75",
+    "HumanEval/76",
+    "HumanEval/77",
+    "HumanEval/78",
+    "HumanEval/79"
+  ],
+  "public_passed": 43,
+  "public_total": 70,
+  "results": [
+    {
+      "task_id": "HumanEval/72",
+      "public_passed": 6,
+      "public_total": 6,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "generalize",
+      "preview": "def will_it_fly(q, w):\\n    return sum(q) <= w and q == q[::-1]"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "public_passed": 1,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\ndef smallest_change(arr):\\n    from collections import Counter\\n    counts = Counter(arr)\\n    min_changes = 0\\n    for count in counts:\\n        if count > 1:\\n            min_changes += (count - 1)\\n    return min_c"
+    },
+    {
+      "task_id": "HumanEval/74",
+      "public_passed": 9,
+      "public_total": 9,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "generalize",
+      "preview": "def total_match(lst1, lst2):\\n    total1 = sum(len(s) for s in lst1)\\n    total2 = sum(len(s) for s in lst2)\\n    if total1 < total2: return lst1\\n    return lst1 if total1 == total2 else lst2"
+    },
+    {
+      "task_id": "HumanEval/75",
+      "public_passed": 3,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def is_multiply_prime(a):\\n    if a < 0 or a == 0 or a == 1:\\n        return False\\n    for p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]:\\n        if p * p <= a and a "
+    },
+    {
+      "task_id": "HumanEval/76",
+      "public_passed": 6,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_simple_power(x, n):\\n    return int(x**n) == x"
+    },
+    {
+      "task_id": "HumanEval/77",
+      "public_passed": 11,
+      "public_total": 16,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def iscube(a):\\n    return a ** 3 == a"
+    },
+    {
+      "task_id": "HumanEval/78",
+      "public_passed": 3,
+      "public_total": 13,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def hex_key(num):\\n    if not num or num == \"\":\\n        return 0\\n    s = str(num)\\n    count = 0\\n    for c in s:\\n        if c in \"0123456789ABCDEF\":\\n            if int(c) in [2, 3, 5, 7, 11, 13]:\\n                count += 1"
+    },
+    {
+      "task_id": "HumanEval/79",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def decimal_to_binary(decimal):\\n    return \"db\" + bin(decimal)[2:] + \"db\""
+    }
+  ],
+  "samples_file": "/Users/usman/Documents/Vibed/finetuneqwen/results/autonomous_loop/slice_72_79_feedback_gen.jsonl"
+}

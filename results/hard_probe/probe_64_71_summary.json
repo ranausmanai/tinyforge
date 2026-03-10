@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 64,
+  "max_tasks": 8,
+  "population": 1,
+  "generations": 1,
+  "elites": 1,
+  "temperature": 0.0,
+  "selected_task_ids": [
+    "HumanEval/64",
+    "HumanEval/65",
+    "HumanEval/66",
+    "HumanEval/67",
+    "HumanEval/68",
+    "HumanEval/69",
+    "HumanEval/70",
+    "HumanEval/71"
+  ],
+  "public_passed": 41,
+  "public_total": 78,
+  "results": [
+    {
+      "task_id": "HumanEval/64",
+      "public_passed": 4,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def vowels_count(s):\\n    \"\"\"Write a function vowels_count which takes a string representing\\n    a word as input and returns the number of vowels in the string.\\n    Vowels in this case are 'a', 'e', 'i', 'o', 'u'. Here, '"
+    },
+    {
+      "task_id": "HumanEval/65",
+      "public_passed": 0,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def circular_shift(x, shift):\\n    if x == 0:\\n        return \"0\"\\n    digits = [int(d) for d in str(x)]\\n    n = len(digits)\\n    result = []\\n    for i in range(n - shift, n):\\n        result.append(digits[i])\\n        result."
+    },
+    {
+      "task_id": "HumanEval/66",
+      "public_passed": 8,
+      "public_total": 8,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def digitSum(s):\\n    return sum(ord(c) for c in s if c.isupper())"
+    },
+    {
+      "task_id": "HumanEval/67",
+      "public_passed": 0,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def fruit_distribution(s,n):\\n    \"\"\"\\n    In this task, you will be given a string that represents a number of apples and oranges \\n    that are distributed in a basket of fruit this basket contains \\n    apples, oranges, a"
+    },
+    {
+      "task_id": "HumanEval/68",
+      "public_passed": 0,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def pluck(arr):\\n    \"\"\"\\n    Given an array representing a branch of a tree that has non-negative integer nodes\\n    your task is to pluck one of the nodes and return it.\\n    The plucked node should be the node with the sm"
+    },
+    {
+      "task_id": "HumanEval/69",
+      "public_passed": 23,
+      "public_total": 25,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def search(lst):\\n    if not lst:\\n        return -1\\n    max_val = max(lst)\\n    freq = {}\\n    for x in lst:\\n        freq[x] = freq.get(x, 0) + 1\\n    for x in lst:\\n        if freq[x] >= x and x > 0:\\n            return x\\n   "
+    },
+    {
+      "task_id": "HumanEval/70",
+      "public_passed": 2,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def strange_sort_list(lst):\\n    if not lst:\\n        return lst\\n    return [lst[0]] + [x for x in lst[1:] if x > lst[0]]"
+    },
+    {
+      "task_id": "HumanEval/71",
+      "public_passed": 4,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def triangle_area(a, b, c):\\n    if a + b <= c or a + c <= b or b + c <= a:\\n        return -1\\n    return round(a + b + c, 2)"
+    }
+  ],
+  "samples_file": "results/hard_probe/probe_64_71.jsonl"
+}

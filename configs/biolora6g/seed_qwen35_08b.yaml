@@ -1,0 +1,23 @@
+# BioLoRA-6G seed phase for Qwen3.5-0.8B
+train: true
+fine_tune_type: lora
+optimizer: adafactor
+
+# Very strict low-memory settings
+num_layers: 1
+batch_size: 1
+iters: 30
+val_batches: 2
+learning_rate: 2e-6
+steps_per_report: 10
+steps_per_eval: 15
+grad_accumulation_steps: 2
+max_seq_length: 192
+grad_checkpoint: true
+save_every: 15
+
+# Tiny seed adapter (bacteria seed)
+lora_parameters:
+  rank: 2
+  dropout: 0.0
+  scale: 6.0

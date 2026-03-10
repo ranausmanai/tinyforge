@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1337,
+  "start_task": 64,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/64",
+    "HumanEval/65",
+    "HumanEval/66",
+    "HumanEval/67",
+    "HumanEval/68",
+    "HumanEval/69",
+    "HumanEval/70",
+    "HumanEval/71"
+  ],
+  "public_passed": 51,
+  "public_total": 78,
+  "results": [
+    {
+      "task_id": "HumanEval/64",
+      "public_passed": 5,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def vowels_count(s):\\n    # Count vowels while skipping non-vowels\\n    count = 0\\n    for char in s:\\n        if char in 'aeiouAEIOUY':\\n            count += 1\\n    return count"
+    },
+    {
+      "task_id": "HumanEval/65",
+      "public_passed": 2,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def circular_shift(x, shift):\\n    return str(x)[-shift:]"
+    },
+    {
+      "task_id": "HumanEval/66",
+      "public_passed": 8,
+      "public_total": 8,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def digitSum(s):\\n    return sum(ord(c) for c in s if c.isupper())"
+    },
+    {
+      "task_id": "HumanEval/67",
+      "public_passed": 0,
+      "public_total": 7,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def fruit_distribution(s, n):\\n    total = int(s)\\n    oranges = int(n)\\n    return total - oranges"
+    },
+    {
+      "task_id": "HumanEval/68",
+      "public_passed": 6,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def pluck(arr):\\n    smallest = float('inf')\\n    for i in range(len(arr)):\\n        if arr[i] % 2 == 0:\\n            smallest = arr[i]\\n            break\\n    else:\\n        return []\\n    \\n    return [smallest, i]"
+    },
+    {
+      "task_id": "HumanEval/69",
+      "public_passed": 23,
+      "public_total": 25,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def search(lst):\\n    from collections import Counter\\n    freq = Counter(lst)\\n    max_freq = max(freq.values())\\n    for x in lst:\\n        if freq[x] >= x and x > 0:\\n            return x\\n    return -1"
+    },
+    {
+      "task_id": "HumanEval/70",
+      "public_passed": 3,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def strange_sort_list(lst):\\n    if not lst:\\n        return lst\\n    return sorted(lst)"
+    },
+    {
+      "task_id": "HumanEval/71",
+      "public_passed": 4,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def triangle_area(a, b, c):\\n    if (a + b <= c) or (a + c <= b) or (b + c <= a):\\n        return -1\\n    return round(a + b - c, 2)"
+    }
+  ],
+  "samples_file": "/Users/usman/Documents/Vibed/finetuneqwen/results/autonomous_loop/slice_64_71_baseline.jsonl"
+}

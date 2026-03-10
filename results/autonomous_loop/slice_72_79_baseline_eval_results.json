@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/72": [
+      {
+        "task_id": "HumanEval/72",
+        "solution": "def will_it_fly(q, w):\n    return q == q[::-1] and sum(q) <= w",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/73": [
+      {
+        "task_id": "HumanEval/73",
+        "solution": "def smallest_change(arr):\n    n = len(arr)\n    count = 0\n    for i in range(n // 2):\n        if arr[i] == arr[n - 1 - i]:\n            continue\n        count += abs(arr[i] - arr[n - 1 - i])\n    return count",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/74": [
+      {
+        "task_id": "HumanEval/74",
+        "solution": "def total_match(lst1, lst2):\n    return lst1 if len(lst1) < len(lst2) else lst2",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/75": [
+      {
+        "task_id": "HumanEval/75",
+        "solution": "def is_multiply_prime(a):\n    if a < 100:\n        return True if (a % 2 == 0 and a % 3 == 0 and a % 5 == 0) else False\n    return False",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/76": [
+      {
+        "task_id": "HumanEval/76",
+        "solution": "def is_simple_power(x, n):\n    return int(x**n) == x",
+        "base_status": "fail",
+        "plus_status": "timeout",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/77": [
+      {
+        "task_id": "HumanEval/77",
+        "solution": "def iscube(a):\n    if a > 0 or a < 0:\n        return a ** 3 == a\n    return True",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/78": [
+      {
+        "task_id": "HumanEval/78",
+        "solution": "def hex_key(num):\n    digits = \"0123456789ABCDEFGF\"\n    primes = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 113, 127, 131, 137, 139, 143, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 229, 233, 239, 241, 251, 253, 257, 263, 269, 271, 277, 281, 283, 297, 307, 311, 3",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/79": [
+      {
+        "task_id": "HumanEval/79",
+        "solution": "def decimal_to_binary(decimal):\n    if not isinstance(decimal, int) or decimal < 0:\n        return \"db\"\n    result = decimal\n    while result > 0:\n        result &= 1\n        result = (result << 1)\n    return \"db\" + str(result) + \"db\"",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

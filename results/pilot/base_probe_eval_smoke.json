@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "adapter_path": "",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "task_pass_rate": 0.5,
+  "test_pass_rate": 0.6666666666666666,
+  "task_passed": 1,
+  "task_total": 2,
+  "test_passed": 4,
+  "test_total": 6,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef sum_even_numbers(nums):\\n    return sum(x for x in nums if x % 2 == 0)\\n```"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=0, got=7; test#2: expected=1, got=4",
+      "completion_preview": "```python\\ndef first_unique_char(s):\\n    \"\"\"\\n    Returns the index of the first non-repeating character in string s,\\n    or -1 if none exists.\\n    \"\"\"\\n    if not s:\\n        return -1\\n\\n    char_counts = {}\\n    for i, char in enumerate(s):\\n   "
+    }
+  ]
+}

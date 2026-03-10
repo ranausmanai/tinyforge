@@ -1,0 +1,38 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1337,
+  "start_task": 72,
+  "max_tasks": 2,
+  "population": 2,
+  "generations": 2,
+  "elites": 1,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/72",
+    "HumanEval/73"
+  ],
+  "public_passed": 0,
+  "public_total": 14,
+  "results": [
+    {
+      "task_id": "HumanEval/72",
+      "public_passed": 0,
+      "public_total": 6,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def will_it_fly(q, w):\\n    return q == q[::-1] and sum(q) <= w"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "public_passed": 0,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def smallest_change(arr):\\n    return sum(arr[i] - arr[len(arr) - 1 - i] for i in range(len(arr) // 2))"
+    }
+  ],
+  "samples_file": "results/smoke_feedback/smoke_feedback.jsonl"
+}

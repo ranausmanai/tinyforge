@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1341,
+  "start_task": 72,
+  "max_tasks": 8,
+  "population": 5,
+  "generations": 4,
+  "elites": 2,
+  "temperature": 0.5,
+  "selected_task_ids": [
+    "HumanEval/72",
+    "HumanEval/73",
+    "HumanEval/74",
+    "HumanEval/75",
+    "HumanEval/76",
+    "HumanEval/77",
+    "HumanEval/78",
+    "HumanEval/79"
+  ],
+  "public_passed": 43,
+  "public_total": 70,
+  "results": [
+    {
+      "task_id": "HumanEval/72",
+      "public_passed": 5,
+      "public_total": 6,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def will_it_fly(q, w):\\n    if len(q) > 1:\\n        return False\\n    return True"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "public_passed": 7,
+      "public_total": 8,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def smallest_change(arr):\\n    min_changes = 0\\n    n = len(arr)\\n    for i in range(n):\\n        left = i\\n        right = n - 1 - i\\n        while left < right:\\n            if arr[left] != arr[right]:\\n                min_cha"
+    },
+    {
+      "task_id": "HumanEval/74",
+      "public_passed": 8,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def total_match(lst1, lst2):\\n    total1 = sum(len(s) for s in lst1)\\n    total2 = sum(len(s) for s in lst2)\\n    return lst1 if total1 < total2 else lst2"
+    },
+    {
+      "task_id": "HumanEval/75",
+      "public_passed": 2,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_multiply_prime(a):\\n    if a < 1 or a > 100:\\n        return False\\n    for i in range(2, a + 1):\\n        if a % i == 0:\\n            return False\\n    return True"
+    },
+    {
+      "task_id": "HumanEval/76",
+      "public_passed": 5,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def is_simple_power(x, n):\\n    return n ** int(x) == x"
+    },
+    {
+      "task_id": "HumanEval/77",
+      "public_passed": 11,
+      "public_total": 16,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\ndef iscube(a):\\n    return a **3 == a\\n```"
+    },
+    {
+      "task_id": "HumanEval/78",
+      "public_passed": 1,
+      "public_total": 13,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def hex_key(num):\\n    if not num or num == \"\":\\n        return 0\\n    if not num[0].isalpha():\\n        return 0\\n    for i in range(len(num)):\\n        digit = int(num[i])\\n        if 2 <= digit <= 9 or 10 <= digit <= 15:\\n   "
+    },
+    {
+      "task_id": "HumanEval/79",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 3,
+      "best_source": "generalize",
+      "preview": "def decimal_to_binary(decimal):\\n    \"\"\"You will be given a number in decimal form and your task is to convert it to\\n    binary format. The function should return a string, with each character representing a binary\\n    nu"
+    }
+  ],
+  "samples_file": "/Users/usman/Documents/Vibed/finetuneqwen/results/autonomous_loop/slice_72_79_feedback_gen_wide.jsonl"
+}

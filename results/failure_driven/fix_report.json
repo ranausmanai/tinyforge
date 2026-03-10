@@ -1,0 +1,51 @@
+{
+  "teacher_model": "qwen2.5-coder:14b",
+  "base_url": "http://localhost:11434/v1",
+  "total_failures": 6,
+  "fixed": 6,
+  "fix_rate": 1.0,
+  "results": [
+    {
+      "task_id": "first_unique_char",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    },
+    {
+      "task_id": "binary_search_first",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    },
+    {
+      "task_id": "merge_intervals",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    },
+    {
+      "task_id": "two_sum_indices",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    },
+    {
+      "task_id": "valid_parentheses",
+      "fixed": true,
+      "attempt": 1,
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  ]
+}

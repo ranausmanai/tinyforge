@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/64": [
+      {
+        "task_id": "HumanEval/64",
+        "solution": "def vowels_count(s):\n    # Count vowels while skipping non-vowels\n    count = 0\n    for char in s:\n        if char in 'aeiouAEIOUY':\n            count += 1\n    return count",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/65": [
+      {
+        "task_id": "HumanEval/65",
+        "solution": "def circular_shift(x, shift):\n    return str(x)[-shift:]",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/66": [
+      {
+        "task_id": "HumanEval/66",
+        "solution": "def digitSum(s):\n    return sum(ord(c) for c in s if c.isupper())",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/67": [
+      {
+        "task_id": "HumanEval/67",
+        "solution": "def fruit_distribution(s, n):\n    total = int(s)\n    oranges = int(n)\n    return total - oranges",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/68": [
+      {
+        "task_id": "HumanEval/68",
+        "solution": "def pluck(arr):\n    smallest = float('inf')\n    for i in range(len(arr)):\n        if arr[i] % 2 == 0:\n            smallest = arr[i]\n            break\n    else:\n        return []\n    \n    return [smallest, i]",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/69": [
+      {
+        "task_id": "HumanEval/69",
+        "solution": "def search(lst):\n    from collections import Counter\n    freq = Counter(lst)\n    max_freq = max(freq.values())\n    for x in lst:\n        if freq[x] >= x and x > 0:\n            return x\n    return -1",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/70": [
+      {
+        "task_id": "HumanEval/70",
+        "solution": "def strange_sort_list(lst):\n    if not lst:\n        return lst\n    return sorted(lst)",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/71": [
+      {
+        "task_id": "HumanEval/71",
+        "solution": "def triangle_area(a, b, c):\n    if (a + b <= c) or (a + c <= b) or (b + c <= a):\n        return -1\n    return round(a + b - c, 2)",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

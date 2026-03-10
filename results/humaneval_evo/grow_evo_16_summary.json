@@ -1,0 +1,178 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/biolora6g/grow",
+  "seed": 1337,
+  "start_task": 0,
+  "max_tasks": 16,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/0",
+    "HumanEval/1",
+    "HumanEval/2",
+    "HumanEval/3",
+    "HumanEval/4",
+    "HumanEval/5",
+    "HumanEval/6",
+    "HumanEval/7",
+    "HumanEval/8",
+    "HumanEval/9",
+    "HumanEval/10",
+    "HumanEval/11",
+    "HumanEval/12",
+    "HumanEval/13",
+    "HumanEval/14",
+    "HumanEval/15"
+  ],
+  "public_passed": 39,
+  "public_total": 63,
+  "results": [
+    {
+      "task_id": "HumanEval/0",
+      "public_passed": 7,
+      "public_total": 7,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List\\n\\n\\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\\n    \"\"\" Check if in given list of numbers, are any two numbers closer to each other\\n    than given threshold.\\n  "
+    },
+    {
+      "task_id": "HumanEval/1",
+      "public_passed": 0,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def separate_paren_groups(paren_string: str) -> List[str]:\\n    groups = []\\n    stack = []\\n    for char in paren_string:\\n        if char == '(':\\n            stack.append(char)\\n        elif char == ')':\\n            if not "
+    },
+    {
+      "task_id": "HumanEval/2",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def truncate_number(number: float) -> float:\\n    return number % 1"
+    },
+    {
+      "task_id": "HumanEval/3",
+      "public_passed": 6,
+      "public_total": 6,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List\\n\\ndef below_zero(operations: List[int]) -> bool:\\n    \"\"\" Detect if the account balance falls below zero at any point in the list of operations.\\n    \"\"\"\\n    balance = 0\\n    for operation i"
+    },
+    {
+      "task_id": "HumanEval/4",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\nfrom typing import List\\n\\ndef mean_absolute_deviation(numbers: List[float]) -> float:\\n    mean = sum(numbers) / len(numbers)\\n    deviations = [abs(x - mean) for x in numbers]\\n    return sum(deviations) / len(dev"
+    },
+    {
+      "task_id": "HumanEval/5",
+      "public_passed": 1,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List\\n\\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\\n    if not numbers:\\n        return []\\n\\n    return [delimeter] + [num for num in numbers[1:] if num != delimeter]\\n```"
+    },
+    {
+      "task_id": "HumanEval/6",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\ndef parse_nested_parens(paren_string: str) -> List[int]:\\n    result = []\\n    depth = 0\\n    for char in paren_string:\\n        if char == '(':\\n            depth += 1\\n        elif char == ')':\\n            depth -="
+    },
+    {
+      "task_id": "HumanEval/7",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\nfrom typing import List\\n\\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\\n    return [string for string in strings if substring in string]\\n```"
+    },
+    {
+      "task_id": "HumanEval/8",
+      "public_passed": 1,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List, Tuple\\n\\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\\n    if not numbers:\\n        return (0, 1)\\n    return (sum(numbers), 1 * prod(numbers))\\n```"
+    },
+    {
+      "task_id": "HumanEval/9",
+      "public_passed": 1,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "```python\\nfrom typing import List, Tuple\\n\\ndef rolling_max(numbers: List[int]) -> List[int]:\\n    return [max(numbers[i:i+2]) for i in range(len(numbers) - 2)]\\n```"
+    },
+    {
+      "task_id": "HumanEval/10",
+      "public_passed": 3,
+      "public_total": 5,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\ndef is_palindrome(s: str) -> bool:\\n    return s == s[::-1]\\n\\ndef make_palindrome(s: str) -> str:\\n    result = s\\n    while len(result) > 1 and result != result[::-1]:\\n        result = result[:-len(result)]\\n    re"
+    },
+    {
+      "task_id": "HumanEval/11",
+      "public_passed": 0,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\ndef string_xor(a: str, b: str) -> str:\\n    return ''.join([c for c in a + b if c == '1'])\\n```"
+    },
+    {
+      "task_id": "HumanEval/12",
+      "public_passed": 2,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "from typing import List, Optional\\n\\ndef longest(strings: List[str]) -> Optional[str]:\\n    if not strings:\\n        return None\\n    return max(strings)"
+    },
+    {
+      "task_id": "HumanEval/13",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "```python\\ndef greatest_common_divisor(a: int, b: int) -> int:\\n    while a != 0 and b != 0:\\n        a, b = b, a % b\\n    return a\\n```"
+    },
+    {
+      "task_id": "HumanEval/14",
+      "public_passed": 1,
+      "public_total": 3,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "```python\\nfrom typing import List\\n\\ndef all_prefixes(string: str) -> List[str]:\\n    return [s for s in range(len(string)) for p in range(len(s), 0, -1) if s == p]\\n```"
+    },
+    {
+      "task_id": "HumanEval/15",
+      "public_passed": 3,
+      "public_total": 3,
+      "public_status": "pass",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def string_sequence(n: int) -> str:\\n    return \" \".join([str(i) for i in range(n + 1)])"
+    }
+  ],
+  "samples_file": "results/humaneval_evo/grow_evo_16.jsonl"
+}

@@ -1,0 +1,85 @@
+{
+  "hash": "fe585eb4df8c88d844eeb463ea4d0302",
+  "eval": {
+    "HumanEval/56": [
+      {
+        "task_id": "HumanEval/56",
+        "solution": "def correct_bracketing(brackets: str) -> bool:\n    \"\"\"\n    Check if every opening bracket has a corresponding closing bracket.\n    \"\"\"\n    stack = []\n    for char in brackets:\n        if char in \"<()\":\n            stack.append(char)\n        elif char in \">\":\n            if not stack:\n                return False\n            stack.pop()\n    return len(stack) == 0",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/57": [
+      {
+        "task_id": "HumanEval/57",
+        "solution": "def monotonic(l: list):\n    return all(l[i] < l[i+1] for i in range(len(l)-1)) or all(l[i] > l[i+1] for i in range(len(l)-1))",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/58": [
+      {
+        "task_id": "HumanEval/58",
+        "solution": "def common(l1: list, l2: list):\n    unique_elements = set(l1) & set(l2)\n    return sorted(list(unique_elements))",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/59": [
+      {
+        "task_id": "HumanEval/59",
+        "solution": "def largest_prime_factor(n: int) -> int:\n    if n <= 1:\n        return 0\n    if n == 2:\n        return 2\n    if n % 2 == 0:\n        return largest_prime_factor(n // 2)\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return largest_prime_factor(n // i)\n    return n",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/60": [
+      {
+        "task_id": "HumanEval/60",
+        "solution": "def sum_to_n(n: int) -> int:\n    return n * (n + 1) // 2",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/61": [
+      {
+        "task_id": "HumanEval/61",
+        "solution": "def correct_bracketing(brackets: str):\n    stack = []\n    for char in brackets:\n        if char == '(':\n            stack.append(char)\n        elif char == ')':\n            if not stack:\n                return False\n            stack.pop()\n    return len(stack) == 0",
+        "base_status": "pass",
+        "plus_status": "pass",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/62": [
+      {
+        "task_id": "HumanEval/62",
+        "solution": "def derivative(xs: list):\n    return [xs[i] for i in range(len(xs) - 1)]",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ],
+    "HumanEval/63": [
+      {
+        "task_id": "HumanEval/63",
+        "solution": "def fibfib(n: int) -> int:\n    if n <= 1:\n        return 0\n    elif n == 2:\n        return 1\n    else:\n        result = 0\n        for i in range(2, n + 1):\n            result += fibfib(i - 1) + fibfib(i - 2) + fibfib(i - 3)\n        return result",
+        "base_status": "fail",
+        "plus_status": "fail",
+        "base_fail_tests": [],
+        "plus_fail_tests": []
+      }
+    ]
+  }
+}

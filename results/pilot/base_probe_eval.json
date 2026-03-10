@@ -1,0 +1,109 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "adapter_path": "",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "task_pass_rate": 0.5,
+  "test_pass_rate": 0.6944444444444444,
+  "task_passed": 6,
+  "task_total": 12,
+  "test_passed": 25,
+  "test_total": 36,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef sum_even_numbers(nums):\\n    return sum(x for x in nums if x % 2 == 0)\\n```"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=0, got=7; test#2: expected=1, got=4",
+      "completion_preview": "```python\\ndef first_unique_char(s):\\n    \"\"\"\\n    Returns the index of the first non-repeating character in string s,\\n    or -1 if none exists.\\n    \"\"\"\\n    if not s:\\n        return -1\\n\\n    char_counts = {}\\n    for i, char in enumerate(s):\\n   "
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=True, got=False; test#2: expected=True, got=False",
+      "completion_preview": "```python\\ndef is_anagram(a, b):\\n    # Convert both strings to lowercase and remove spaces\\n    a_lower = ''.join(c.lower() for c in a if c.isalnum())\\n    b_lower = ''.join(c.lower() for c in b if c.isalnum())\\n    \\n    # Check if lengths are "
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: expected=1, got=2",
+      "completion_preview": "```python\\ndef binary_search_first(nums, target):\\n    \"\"\"\\n    Returns the first index of target in sorted list nums, or -1 if not found.\\n    \\n    Args:\\n        nums (list): Sorted list of integers\\n        target (int): Integer to search for\\n"
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef merge_intervals(intervals):\\n    \"\"\"\\n    Merge overlapping intervals and return a list of non-overlapping intervals.\\n    \\n    Args:\\n        intervals: List of [start, end] tuples\\n        \\n    Returns:\\n        List of [start, en"
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef two_sum_indices(nums, target):\\n    \"\"\"\\n    Returns [i, j] with i < j such that nums[i] + nums[j] == target.\\n    Returns [] if no such pair exists.\\n    Returns the first valid pair by scanning i left-to-right and j left-to-righ"
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef fizzbuzz_list(n):\\n    \"\"\"\\n    Returns a list of strings from 1 to n replacing multiples of 3 with 'Fizz',\\n    5 with 'Buzz', and both with 'FizzBuzz'.\\n    \"\"\"\\n    result = []\\n    for i in range(1, n + 1):\\n        if i % 3 == 0"
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=True, got=False; test#2: expected=True, got=False",
+      "completion_preview": "```python\\ndef valid_parentheses(s):\\n    \"\"\"\\n    Returns True if the string s contains balanced and correctly nested brackets ().\\n    \\n    Args:\\n        s (str): Input string containing only brackets.\\n        \\n    Returns:\\n        bool: True"
+    },
+    {
+      "task_id": "group_by_length",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef group_by_length(words):\\n    \"\"\"\\n    Returns a dictionary mapping word length to count.\\n    \\n    Args:\\n        words (list of str): List of words to process.\\n        \\n    Returns:\\n        dict: Dictionary with word length as ke"
+    },
+    {
+      "task_id": "rotate_right",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef rotate_right(nums, k):\\n    \"\"\"\\n    Returns a new list rotated right by k steps.\\n    \\n    Parameters:\\n    nums (list): The input list of integers.\\n    k (int): Number of steps to rotate right.\\n    \\n    Returns:\\n    list: The ro"
+    },
+    {
+      "task_id": "longest_common_prefix",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: SyntaxError('invalid syntax', ('<string>', 1, 1, '```python\\n', 1, 2)); test#1: SyntaxError('invalid syntax', ('<string>', 1, 1, '```python\\n', 1, 2)); test#2: SyntaxError('invalid syntax', ('<string>', 1, 1, '```python\\n', 1, 2))",
+      "completion_preview": "```python\\ndef longest_common_prefix(words):\\n    \"\"\"\\n    Returns the longest common prefix string across a list of strings.\\n    \\n    Args:\\n        words (list[str]): List of strings to compare.\\n        \\n    Returns:\\n        str: The longest "
+    },
+    {
+      "task_id": "count_words",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: expected={'hello': 2, 'world': 1}, got={'hello,': 1, 'hello': 1, 'world!': 1}",
+      "completion_preview": "```python\\ndef count_words(text):\\n    \"\"\"\\n    Lowercases text, splits on whitespace, strips punctuation from word ends,\\n    and returns a dictionary of word counts.\\n    \"\"\"\\n    # Lowercase the text\\n    text = text.lower()\\n    \\n    # Split on"
+    }
+  ]
+}

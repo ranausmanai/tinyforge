@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finetuneqwen"
+version = "0.1.0"
+description = "QLoRA fine-tuning and coding benchmark pipeline for small Qwen models"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "usman" }]
+dependencies = [
+  "torch>=2.2.0",
+  "transformers>=4.48.0",
+  "datasets>=3.1.0",
+  "accelerate>=1.1.0",
+  "peft>=0.13.0",
+  "bitsandbytes>=0.44.0",
+  "sentencepiece>=0.2.0",
+  "safetensors>=0.4.5",
+  "evalplus>=0.3.1",
+  "pyyaml>=6.0",
+]
+
+[project.scripts]
+finetuneqwen-prepare = "finetuneqwen.prepare_data:main"
+finetuneqwen-train = "finetuneqwen.train_qlora:main"
+finetuneqwen-merge = "finetuneqwen.merge_lora:main"
+finetuneqwen-pilot-prepare = "finetuneqwen.prepare_pilot_data:main"
+finetuneqwen-pilot-eval = "finetuneqwen.pilot_probe_eval:main"
+finetuneqwen-humaneval-evo = "finetuneqwen.humaneval_evolutionary_eval:main"
+finetuneqwen-export-humaneval-selftrain = "finetuneqwen.export_humaneval_selftrain:main"
+finetuneqwen-summarize-humaneval-slice = "finetuneqwen.summarize_humaneval_slice:main"
+finetuneqwen-merge-jsonl = "finetuneqwen.merge_jsonl_files:main"
+finetuneqwen-evaluate-humaneval-slice = "finetuneqwen.evaluate_humaneval_slice:main"
+finetuneqwen-log-summary = "finetuneqwen.summarize_train_log:main"
+finetuneqwen-build-failures = "finetuneqwen.build_failure_bank:main"
+finetuneqwen-generate-fixes = "finetuneqwen.generate_failure_fixes:main"
+finetuneqwen-failure-to-mlx = "finetuneqwen.failure_data_to_mlx:main"
+finetuneqwen-mix-failure-data = "finetuneqwen.mix_failure_with_rehearsal:main"
+tinyforge = "finetuneqwen.tinyforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

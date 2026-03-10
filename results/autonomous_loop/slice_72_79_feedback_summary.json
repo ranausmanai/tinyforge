@@ -1,0 +1,98 @@
+{
+  "model": "models/mlx-q4-qwen35-08b",
+  "adapter_path": "outputs/humaneval_repair_hard_v1/adapter",
+  "seed": 1338,
+  "start_task": 72,
+  "max_tasks": 8,
+  "population": 4,
+  "generations": 3,
+  "elites": 2,
+  "temperature": 0.6,
+  "selected_task_ids": [
+    "HumanEval/72",
+    "HumanEval/73",
+    "HumanEval/74",
+    "HumanEval/75",
+    "HumanEval/76",
+    "HumanEval/77",
+    "HumanEval/78",
+    "HumanEval/79"
+  ],
+  "public_passed": 53,
+  "public_total": 70,
+  "results": [
+    {
+      "task_id": "HumanEval/72",
+      "public_passed": 6,
+      "public_total": 6,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def will_it_fly(q, w):\\n    return q == q[::-1] and sum(q) <= w"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "public_passed": 8,
+      "public_total": 8,
+      "public_status": "pass",
+      "best_generation": 0,
+      "best_source": "seed",
+      "preview": "def smallest_change(arr):\\n    n = len(arr)\\n    min_changes = 0\\n    for i in range(n):\\n        if arr[i] < arr[n-1-i]:\\n            min_changes += 1\\n    return min_changes"
+    },
+    {
+      "task_id": "HumanEval/74",
+      "public_passed": 8,
+      "public_total": 9,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def total_match(lst1, lst2):\\n    return lst1 if len(lst1) < len(lst2) else lst2"
+    },
+    {
+      "task_id": "HumanEval/75",
+      "public_passed": 2,
+      "public_total": 4,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def is_multiply_prime(a):\\n    if not (3 <= a <= 100):\\n        return False\\n    return True"
+    },
+    {
+      "task_id": "HumanEval/76",
+      "public_passed": 6,
+      "public_total": 10,
+      "public_status": "fail",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def is_simple_power(x, n):\\n    return x == pow(n, int(n))"
+    },
+    {
+      "task_id": "HumanEval/77",
+      "public_passed": 16,
+      "public_total": 16,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def iscube(a):\\n    '''\\n    Write a function that takes an integer a and returns True\\n    if this integer is a cube of some integer number.\\n    Note: you may assume the input is always valid.\\n    Examples:\\n    iscube(1) ="
+    },
+    {
+      "task_id": "HumanEval/78",
+      "public_passed": 3,
+      "public_total": 13,
+      "public_status": "fail",
+      "best_generation": 1,
+      "best_source": "mutate",
+      "preview": "def hex_key(num: str) -> int:\\n    \"\"\"\\n    Function that counts the number of prime hexadecimal digits in the input string.\\n    We iterate through each character.\\n    \"\"\"\\n    count = 0\\n    for char in num:\\n        if char"
+    },
+    {
+      "task_id": "HumanEval/79",
+      "public_passed": 4,
+      "public_total": 4,
+      "public_status": "pass",
+      "best_generation": 2,
+      "best_source": "mutate",
+      "preview": "def decimal_to_binary(decimal):\\n    return f\"db{str(bin(decimal))[2:]}db\""
+    }
+  ],
+  "samples_file": "/Users/usman/Documents/Vibed/finetuneqwen/results/autonomous_loop/slice_72_79_feedback.jsonl"
+}

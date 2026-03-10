@@ -1,0 +1,109 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "adapter_path": "outputs/pilot_lora_qwen35_08b_v2",
+  "tasks_file": "data/probes/pilot_coding_probes.jsonl",
+  "task_pass_rate": 0.4166666666666667,
+  "test_pass_rate": 0.6388888888888888,
+  "task_passed": 5,
+  "task_total": 12,
+  "test_passed": 23,
+  "test_total": 36,
+  "results": [
+    {
+      "task_id": "sum_even_numbers",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef sum_even_numbers(nums):\\n    return sum(x for x in nums if x % 2 == 0)\\n```"
+    },
+    {
+      "task_id": "first_unique_char",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef first_unique_char(s):\\n    if not s:\\n        return -1\\n    \\n    char_counts = {}\\n    for char in s:\\n        char_counts[char] = char_counts.get(char, 0) + 1\\n    \\n    for char in s:\\n        if char_counts[char] == 1:\\n           "
+    },
+    {
+      "task_id": "is_anagram",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=True, got=False; test#2: expected=True, got=False",
+      "completion_preview": "```python\\ndef is_anagram(a, b):\\n    # Convert both strings to lowercase and remove spaces\\n    a_lower = ''.join(c.lower() for c in a if c.isalnum())\\n    b_lower = ''.join(c.lower() for c in b if c.isalnum())\\n    \\n    # Check if the two stri"
+    },
+    {
+      "task_id": "binary_search_first",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: expected=1, got=2",
+      "completion_preview": "```python\\ndef binary_search_first(nums, target):\\n    left, right = 0, len(nums) - 1\\n    while left <= right:\\n        mid = left + (right - left) // 2\\n        if nums[mid] == target:\\n            return mid\\n        elif nums[mid] < target:\\n  "
+    },
+    {
+      "task_id": "merge_intervals",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=[[1, 6], [8, 10], [15, 18]], got=[(1, 6), (8, 10), (15, 18)]; test#1: expected=[[1, 5]], got=[(1, 5)]",
+      "completion_preview": "```python\\ndef merge_intervals(intervals):\\n    if not intervals:\\n        return []\\n    \\n    intervals.sort(key=lambda x: x[0])\\n    \\n    merged = []\\n    current_start = intervals[0][0]\\n    current_end = intervals[0][1]\\n    \\n    for start, end"
+    },
+    {
+      "task_id": "two_sum_indices",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected=[0, 1], got=[]; test#1: expected=[1, 2], got=[]",
+      "completion_preview": "```python\\ndef two_sum_indices(nums, target):\\n    if len(nums) < 2:\\n        return []\\n    \\n    # Dictionary to store the index of the number we've seen so far\\n    seen = {}\\n    result = []\\n    \\n    for i in range(len(nums)):\\n        # If the"
+    },
+    {
+      "task_id": "fizzbuzz_list",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef fizzbuzz_list(n):\\n    result = []\\n    for i in range(1, n + 1):\\n        if i % 3 == 0 and i % 5 == 0:\\n            result.append(\"FizzBuzz\")\\n        elif i % 3 == 0:\\n            result.append(\"Fizz\")\\n        elif i % 5 == 0:\\n  "
+    },
+    {
+      "task_id": "valid_parentheses",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef valid_parentheses(s):\\n    stack = []\\n    for char in s:\\n        if char == '(':\\n            stack.append(char)\\n        elif char == ')':\\n            if not stack or stack[-1] != '(':\\n                return False\\n            st"
+    },
+    {
+      "task_id": "group_by_length",
+      "passed": true,
+      "passed_tests": 3,
+      "total_tests": 3,
+      "error": "",
+      "completion_preview": "```python\\ndef group_by_length(words):\\n    \"\"\"\\n    Returns a dictionary mapping word length to count.\\n    \\n    Args:\\n        words (list of str): A list of words to process.\\n        \\n    Returns:\\n        dict: A dictionary where keys are wor"
+    },
+    {
+      "task_id": "rotate_right",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 3,
+      "error": "test#0: timeout; test#1: expected=[2, 1], got=[1, 2]; test#2: ZeroDivisionError('integer modulo by zero')",
+      "completion_preview": "```python\\ndef rotate_right(nums, k):\\n    \"\"\"\\n    Rotates the list nums right by k steps.\\n    \\n    Parameters:\\n    nums (list): The input list of integers\\n    k (int): Number of steps to rotate right\\n    \\n    Returns:\\n    list: The rotated l"
+    },
+    {
+      "task_id": "longest_common_prefix",
+      "passed": false,
+      "passed_tests": 1,
+      "total_tests": 3,
+      "error": "test#0: expected='fl', got='flow'; test#1: expected='', got='dog'",
+      "completion_preview": "```python\\ndef longest_common_prefix(words):\\n    if not words:\\n        return \"\"\\n    \\n    # Get the shortest string to limit the length of the result\\n    shortest = min(words, key=len)\\n    prefix_len = len(shortest)\\n    \\n    # Create a prefi"
+    },
+    {
+      "task_id": "count_words",
+      "passed": false,
+      "passed_tests": 2,
+      "total_tests": 3,
+      "error": "test#0: timeout",
+      "completion_preview": "```python\\ndef count_words(text):\\n    text = text.lower()\\n    words = text.split()\\n    word_counts = {}\\n    for word in words:\\n        word = word.strip()\\n        if word:\\n            word_counts[word] = word_counts.get(word, 0) + 1\\n    retu"
+    }
+  ]
+}
